@@ -44,8 +44,11 @@ export function formatTopicBrief(topic: IntelligenceTopic): string {
   ].join("\n");
 }
 
-export function formatFollowers(count: number | null): string {
-  if (count === null) return "N/A";
+export function formatFollowers(
+  count: number | null,
+  note?: string | null,
+): string {
+  if (count === null) return note?.trim() || "Pending first scan";
   return count.toLocaleString("en-IN");
 }
 

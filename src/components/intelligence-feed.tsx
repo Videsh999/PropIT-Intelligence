@@ -18,6 +18,7 @@ import {
 import type { CorridorId, IntelligenceTopic } from "@/lib/types";
 import { LAST_VERIFIED_SCAN_FULL } from "@/lib/types";
 import { TrendBadge } from "@/components/badges";
+import { SourceChips } from "@/components/source-chips";
 
 function corridorFromParam(value: string | null): CorridorId | "All" {
   if (!value) return "All";
@@ -91,20 +92,27 @@ function IntelligenceFeedInner() {
         </div>
         <div className="grid gap-3 lg:grid-cols-3">
           {spotlight.map((topic) => (
-            <button
+            <article
               key={topic.id}
-              type="button"
-              onClick={() => setSelected(topic)}
-              className="rounded-2xl border border-line bg-elevated p-4 text-left shadow-[var(--shadow)] transition hover:border-linestrong"
+              className="rounded-2xl border border-line bg-elevated p-4 shadow-[var(--shadow)] transition hover:border-linestrong"
             >
-              <TrendBadge level={topic.trendLevel} />
-              <h3 className="mt-3 font-serif text-lg leading-snug tracking-tight">
-                {topic.headline}
-              </h3>
-              <p className="mt-2 line-clamp-3 text-sm leading-6 text-inksoft">
-                {topic.whyItMatters}
-              </p>
-            </button>
+              <button
+                type="button"
+                onClick={() => setSelected(topic)}
+                className="w-full text-left"
+              >
+                <TrendBadge level={topic.trendLevel} />
+                <h3 className="mt-3 font-serif text-lg leading-snug tracking-tight">
+                  {topic.headline}
+                </h3>
+                <p className="mt-2 line-clamp-3 text-sm leading-6 text-inksoft">
+                  {topic.whyItMatters}
+                </p>
+              </button>
+              <div className="mt-3">
+                <SourceChips urls={topic.sourceLinks} />
+              </div>
+            </article>
           ))}
         </div>
       </section>

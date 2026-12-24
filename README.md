@@ -38,8 +38,16 @@ Import this repository into Vercel. The default Next.js build settings are suffi
 
 ## Views
 
-1. **Hot Topics** — KPI bar, breaking spotlight, filters, topic cards, and an 11-field intelligence drawer with Copy Brief.
+1. **Hot Topics** — KPI bar, breaking spotlight, filters, topic cards with clickable platform-tagged source chips, and an 11-field intelligence drawer with Copy Brief.
 2. **Corridors** — Six Hyderabad growth corridors with Recharts market-pulse charts. Selecting a corridor filters the feed.
-3. **Watchlist** — Preloaded X / Instagram / LinkedIn sources, local add-account form, and active/mute toggles. Read-only desk: research and verification only.
+3. **Daily Log** — Day-to-day intelligence summaries. Future daily runs append a new object in `src/data/dailySummaries.ts`.
+4. **Watchlist** — Live `@propitIndia` follows plus additional sources, with search, tier/platform/followed filters, card/table views, and local add/mute/remove.
+5. **Export** — One-click JSON / JSONL downloads and a copyable `/api/training-data` endpoint for agentic AI training.
 
-Last verified scan: 24 Dec 2026, 1:15 PM IST (UTC+5:30).
+## Training data API
+
+- `GET /api/training-data` — versioned JSON (`schemaVersion: "1.0.0"`)
+- `GET /api/training-data?format=jsonl` — newline-delimited training records
+
+Last verified intelligence scan: 24 Dec 2026, 1:15 PM IST (UTC+5:30).
+`@propitIndia` following list synced: 24 Dec 2026, 4:25 PM IST (UTC+5:30).
