@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f6f4ef;
+  --bg-elevated: #ffffff;
+  --bg-muted: #efece4;
+  --ink: #12141a;
+  --ink-soft: #3d4350;
+  --muted: #6b7180;
+  --line: #e2ddd2;
+  --line-strong: #cfc8b8;
+  --accent: #0f3f42;
+  --accent-soft: #dceceb;
+  --breaking: #9f1d1d;
+  --breaking-soft: #f8e4e2;
+  --high: #9a4b08;
+  --high-soft: #f6eadb;
+  --medium: #1d4e89;
+  --medium-soft: #e3edf7;
+  --ok: #17663a;
+  --ok-soft: #def0e6;
+  --warn: #8a5a00;
+  --warn-soft: #f6edd4;
+  --shadow: 0 18px 50px rgba(18, 20, 26, 0.08);
+}
+
+.dark {
+  --bg: #0c0e12;
+  --bg-elevated: #14181f;
+  --bg-muted: #1b212b;
+  --ink: #f4f1ea;
+  --ink-soft: #c9cdd6;
+  --muted: #939aa8;
+  --line: #2a313c;
+  --line-strong: #3a4352;
+  --accent: #8fd0cc;
+  --accent-soft: #173033;
+  --breaking: #ff8d84;
+  --breaking-soft: #3a1c1c;
+  --high: #f0b36a;
+  --high-soft: #3a2a16;
+  --medium: #8eb6ea;
+  --medium-soft: #1a2838;
+  --ok: #7dcea0;
+  --ok-soft: #173024;
+  --warn: #e2c36a;
+  --warn-soft: #332b16;
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-elevated: var(--bg-elevated);
+  --color-mutedbg: var(--bg-muted);
+  --color-ink: var(--ink);
+  --color-inksoft: var(--ink-soft);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-linestrong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accentsoft: var(--accent-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-newsreader);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  border-color: var(--line);
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.desk-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: -1px -1px;
+}
