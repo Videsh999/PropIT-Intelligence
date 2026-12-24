@@ -16,7 +16,7 @@ export function KpiBar() {
     { label: "High-Impact Developments", value: String(highImpact) },
     {
       label: "Monitored Watchlist Accounts",
-      value: `${WATCHLIST_KPI.x} X + ${WATCHLIST_KPI.instagram} IG + ${WATCHLIST_KPI.linkedin} LI`,
+      value: `${WATCHLIST_KPI.followedByPropIT} followed · ${WATCHLIST_KPI.x} X · ${WATCHLIST_KPI.instagram} IG links · ${WATCHLIST_KPI.linkedin} LI links`,
     },
     { label: "Last Verified Scan", value: LAST_VERIFIED_SCAN },
   ];

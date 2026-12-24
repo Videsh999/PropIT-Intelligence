@@ -1,15 +1,17 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Bookmark, BookmarkCheck, Check, Copy, ExternalLink, X } from "lucide-react";
+import { Bookmark, BookmarkCheck, Check, Copy, X } from "lucide-react";
 import {
   CategoryBadge,
   ImpactBadge,
   TrendBadge,
   VerificationBadge,
 } from "@/components/badges";
-import { formatTopicBrief, hostnameFromUrl } from "@/lib/brief";
+import { SourceChips } from "@/components/source-chips";
+import { formatTopicBrief } from "@/lib/brief";
 import type { IntelligenceTopic } from "@/lib/types";
+import { isSafeHttpUrl } from "@/lib/urls";
 
 interface TopicDrawerProps {
   topic: IntelligenceTopic | null;
@@ -117,24 +119,23 @@ export function TopicDrawer({
             {topic.whyItMatters}
           </Field>
           <Field index="6" label="SOURCE LINKS">
-            <ul className="space-y-2">
-              {topic.sourceLinks.map((link) => (
-                <li key={link}>
-                  <a
-                    href={link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-start gap-2 break-all text-accent underline-offset-2 hover:underline"
-                  >
-                    <ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-                    <span>
-                      {hostnameFromUrl(link)}
-                      <span className="mt-0.5 block text-xs text-muted">{link}</span>
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <div className="space-y-3">
+              <SourceChips urls={topic.sourceLinks} />
+              <ul className="space-y-2">
+                {topic.sourceLinks.filter(isSafeHttpUrl).map((link) => (
+                  <li key={link}>
+                    <a
+                      href={link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="break-all text-accent underline-offset-2 hover:underline"
+                    >
+                      {link}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </Field>
           <Field index="7" label="PUBLISHED / DETECTED (IST, UTC+5:30)">
             {topic.publishedDetected}

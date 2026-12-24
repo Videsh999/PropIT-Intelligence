@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   Activity,
+  CalendarDays,
+  Database,
   MapPinned,
   Moon,
   Radar,
@@ -17,7 +19,9 @@ import { useTheme } from "@/components/theme-provider";
 const NAV = [
   { href: "/", label: "Hot Topics", icon: Radar },
   { href: "/corridors", label: "Corridors", icon: MapPinned },
+  { href: "/daily-log", label: "Daily Log", icon: CalendarDays },
   { href: "/watchlist", label: "Watchlist", icon: Users },
+  { href: "/export", label: "Export", icon: Database },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -42,7 +46,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </span>
           </Link>
 
-          <nav className="hidden items-center gap-1 md:flex">
+          <nav className="hidden items-center gap-1 lg:flex">
             {NAV.map((item) => {
               const active =
                 item.href === "/"
@@ -67,7 +71,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </nav>
 
           <div className="flex items-center gap-2">
-            <span className="hidden items-center gap-1.5 rounded-full border border-line bg-elevated px-2.5 py-1 text-[11px] font-medium text-inksoft lg:inline-flex">
+            <span className="hidden items-center gap-1.5 rounded-full border border-line bg-elevated px-2.5 py-1 text-[11px] font-medium text-inksoft xl:inline-flex">
               <ShieldCheck className="h-3.5 w-3.5" />
               Read-Only Intelligence Desk
             </span>
@@ -85,7 +89,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </button>
           </div>
         </div>
-        <div className="border-t border-line/70 px-4 py-2 text-[11px] text-muted sm:px-6 md:hidden">
+        <div className="border-t border-line/70 px-4 py-2 text-[11px] text-muted sm:px-6 lg:hidden">
           <span className="inline-flex items-center gap-1.5">
             <Activity className="h-3.5 w-3.5" />
             Last verified scan {LAST_VERIFIED_SCAN}
@@ -93,12 +97,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
-      <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 pb-24 sm:px-6 md:pb-10">
+      <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 pb-24 sm:px-6 lg:pb-10">
         {children}
       </main>
 
-      <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-elevated/95 backdrop-blur md:hidden">
-        <div className="grid grid-cols-3">
+      <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-elevated/95 backdrop-blur lg:hidden">
+        <div className="grid grid-cols-5">
           {NAV.map((item) => {
             const active =
               item.href === "/"
@@ -109,7 +113,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`flex flex-col items-center gap-1 py-2.5 text-[11px] ${
+                className={`flex flex-col items-center gap-1 py-2.5 text-[10px] ${
                   active ? "text-ink" : "text-muted"
                 }`}
               >

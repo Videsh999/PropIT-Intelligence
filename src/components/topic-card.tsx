@@ -7,6 +7,7 @@ import {
   TrendBadge,
   VerificationBadge,
 } from "@/components/badges";
+import { SourceChips } from "@/components/source-chips";
 import type { IntelligenceTopic } from "@/lib/types";
 
 interface TopicCardProps {
@@ -73,6 +74,13 @@ export function TopicCard({
           </span>
         </div>
       </button>
+
+      <div className="mt-4">
+        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
+          Original sources
+        </p>
+        <SourceChips urls={topic.sourceLinks} />
+      </div>
     </article>
   );
 }

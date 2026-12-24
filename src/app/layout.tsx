@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Newsreader } from "next/font/google";
 import { AppShell } from "@/components/app-shell";
 import { DeskProvider } from "@/components/desk-provider";
+import { ErrorBoundary } from "@/components/error-boundary";
 import { ThemeProvider, themeInitScript } from "@/components/theme-provider";
 import "./globals.css";
 
@@ -40,7 +41,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full bg-bg text-ink">
         <ThemeProvider>
           <DeskProvider>
-            <AppShell>{children}</AppShell>
+            <AppShell>
+              <ErrorBoundary>{children}</ErrorBoundary>
+            </AppShell>
           </DeskProvider>
         </ThemeProvider>
       </body>
