@@ -14,14 +14,87 @@ const highImpactCount = intelligenceTopics.filter(
 
 export const dailySummaries: DailySummary[] = [
   {
-    date: "24 Dec 2026",
-    dateIso: "2026-12-24",
-    scanTimeIST: "24 Dec 2026, 4:25 PM IST",
+    date: "25 Dec 2026",
+    dateIso: "2026-12-25",
+    scanTimeIST: "25 Dec 2026, 9:15 AM IST",
     accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
     trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
     topicsCount: intelligenceTopics.length,
     breakingCount,
     highImpactCount,
+    executiveSummary:
+      "PropIT Intelligence completed the 25 Dec 2026 scan at 9:15 AM IST with 13 clustered Hyderabad developments, including 3 Breaking signals and 10 High-Impact items. @propitIndia still follows 17 accounts, with none newly followed since 24 Dec. East Hyderabad is the main new catalyst after the Cabinet approved six-laning of the NH-65 Hyderabad–Vijayawada corridor. Metro Phase-II is an update with a 3-month start target, not a Central approval. TG RERA issued enforcement orders in 23 builder violation cases. HYDRAA Lothukunta coverage and GCC office-leasing posts are continuing or recirculated coverage of earlier December items, not new breaks. Routine ads and recycled stories were filtered out.",
+    keyMovements: [
+      "Breaking: The Cabinet Committee on Economic Affairs approved the ₹10,287.08-crore six-laning of the 226.30-km Hyderabad–Vijayawada NH-65 section from Malkapur to Gollapudi under the BOT Toll model.",
+      "Breaking update: CM A. Revanth Reddy urged immediate Central clearance for the ₹38,595-crore, 122.9-km Hyderabad Metro Phase-II and said Telangana will wait three months before starting works on its own if required. This is not a Central approval.",
+      "TG RERA issued enforcement orders in 23 builder violation cases, levying penalties and ordering buyer refunds, including named actions in Puppalaguda and Velimela.",
+      "@propitIndia still follows 17 accounts; none were newly followed since 24 Dec 2026.",
+      "HYDRAA Lothukunta coverage is continuing coverage of the earlier December High Court item, not a new break.",
+      "Office/GCC leasing commentary is recirculated coverage of the earlier Q3 2026 GCC leasing item, not a new break.",
+      "Routine ads and recycled stories were filtered out of the clustered topic set.",
+    ],
+    corridorHighlights: [
+      {
+        corridorId: "south-airport",
+        corridorName: "South / Airport",
+        highlight:
+          "No new 25 Dec catalyst was clustered for Shamshabad–Adibatla; the Rafale Final Assembly Line thread remains contingent and unsigned.",
+      },
+      {
+        corridorId: "west-it",
+        corridorName: "West IT Corridor",
+        highlight:
+          "TG RERA named enforcement in Puppalaguda and Velimela raises compliance risk on west and HMDA-peripheral schemes. GCC leasing posts were recirculated coverage, not a new break.",
+      },
+      {
+        corridorId: "core-ghmc",
+        corridorName: "Core GHMC",
+        highlight:
+          "East Hyderabad is the main new catalyst from the NH-65 six-laning approval. Metro Phase-II remains an update with a 3-month start target, and TG RERA's 23 enforcement orders add citywide compliance risk. HYDRAA Lothukunta remains continuing coverage.",
+      },
+      {
+        corridorId: "north-west",
+        corridorName: "North-West",
+        highlight:
+          "No new 25 Dec clustered development was added for Miyapur; the 386-acre HMDA auction plan remains the standing land-price watch item.",
+      },
+      {
+        corridorId: "north-east",
+        corridorName: "North-East",
+        highlight:
+          "No new 25 Dec clustered development was added for Genome Valley; the Matrix Pharmacorp R&D centre remains the standing life-sciences item.",
+      },
+      {
+        corridorId: "outer-south-west",
+        corridorName: "Outer South-West",
+        highlight:
+          "No new 25 Dec clustered development was added for Chandanvelly–Hayathabad; the data-centre pipeline remains the standing industrial land item.",
+      },
+    ],
+    actionTakeaways: [
+      "Treat the NH-65 six-laning approval as the day's primary East Hyderabad catalyst for warehousing, plotted layouts, and residential corridors along Malkapur–Choutuppal–Yadadri, while noting construction-phase traffic disruption risk.",
+      "Treat Metro Phase-II as an urgency update with a 3-month start target, not as Central approval; transit-led pricing still depends on whether Central approval or state-backed tenders materialize.",
+      "Raise compliance diligence on pre-launch and unregistered schemes after TG RERA's 23 enforcement orders, penalties, and buyer-refund directions.",
+      "Do not treat HYDRAA Lothukunta or GCC leasing posts from this scan as new breaks; they continue or recirculate earlier December items.",
+      "@propitIndia still follows 17 accounts, with none newly followed since 24 Dec.",
+    ],
+    verificationNotes: [
+      "Intelligence topics last verified at 25 Dec 2026, 9:15 AM IST. Following-list sync remains 24 Dec 2026, 4:25 PM IST.",
+      "@propitIndia still follows 17 accounts; none newly followed since 24 Dec 2026.",
+      "HYDRAA Lothukunta and office/GCC leasing commentary were marked continuing or recirculated coverage of earlier December items and were not added as new topics.",
+      "Routine ads and recycled stories were filtered out.",
+      "This desk remains read-only: research, discovery, verification, and clustering only.",
+    ],
+  },
+  {
+    date: "24 Dec 2026",
+    dateIso: "2026-12-24",
+    scanTimeIST: "24 Dec 2026, 4:25 PM IST",
+    accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
+    trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
+    topicsCount: 11,
+    breakingCount: 2,
+    highImpactCount: 8,
     executiveSummary:
       "PropIT Intelligence closed 24 Dec 2026 with 11 clustered Hyderabad developments, including 2 Breaking signals and 8 High-Impact items. The live @propitIndia following list was synced at 4:25 PM IST and now covers 17 followed X accounts. South/Airport aerospace, Metro ownership, West Hyderabad price discovery, and South-West data-centre land demand remain the day's decision-critical threads.",
     keyMovements: [
