@@ -5,6 +5,47 @@ export { LAST_VERIFIED_SCAN_FULL };
 
 export const intelligenceTopics: IntelligenceTopic[] = [
   {
+    id: "nh65-hyderabad-vijayawada",
+    headline:
+      "Union Cabinet Approves ₹10,287.08-Crore Six-Laning of 226.30-km Hyderabad–Vijayawada NH-65 Corridor",
+    category: "Infrastructure",
+    location:
+      "East Hyderabad–Vijayawada NH-65 Corridor (Malkapur to Gollapudi; Hayathnagar–Choutuppal–Yadadri–Nalgonda–Suryapet belt)",
+    whatHappened:
+      "On December 24, 2026, the Cabinet Committee on Economic Affairs, chaired by PM Narendra Modi, approved the ₹10,287.08-crore six-lane expansion of the 226.30-km Hyderabad–Vijayawada section of NH-65 (Malkapur to Gollapudi) under the BOT Toll model. The upgrade targets a 2.5-year completion timeline and aims to cut travel time from about 4.5 hours to about 3 hours.",
+    whyItMatters:
+      "Strengthens East Hyderabad's inter-state highway backbone, benefiting warehousing/logistics parks, plotted layouts, and residential corridors along Malkapur–Choutuppal–Yadadri. @HydREGuide also noted near-term construction-phase traffic disruption risks.",
+    sourceLinks: [
+      "https://m.economictimes.com/industry/transportation/roadways/cabinet-clears-rs-10287-crore-six-laning-of-hyderabad-vijayawada-highway/articleshow/137010556.cms",
+      "https://ianslive.in/cabinet-greenlights-6-laning-of-nh-65s-hyderabad-vijayawada-section-for-rs-10287-crore--20261224154203",
+      "https://hyderabadmail.com/hyderabad-vijayawada-nh65-six-laning-ccea-approval/",
+      "https://newsmeter.in/hyderabad/hyderabad-vijayawada-in-3-hours-centre-approves-rs-10-287-crore-six-lane-nh-65-project-781967",
+      "https://x.com/IndianTechGuide/status/2136068176706175119",
+      "https://x.com/hydinfra/status/2136059941039562832",
+      "https://x.com/HydUrbanRealty/status/2136047881287286824",
+      "https://x.com/HydREGuide/status/2136070157189697725",
+      "https://x.com/SaiKris74425063/status/2136301075754037759",
+    ],
+    publishedDetected:
+      "Published 24 Dec 2026, 3:13 PM IST; Detected 25 Dec 2026, 9:15 AM IST",
+    sourceCount: 9,
+    verification: "Officially confirmed",
+    trendLevel: "Breaking",
+    realEstateImpact:
+      "High — Major inter-state highway catalyst for East Hyderabad land appreciation, industrial/warehousing absorption, and residential plotted developments.",
+    impactLevel: "High",
+    impactExplanation:
+      "Major inter-state highway catalyst for East Hyderabad land appreciation, industrial/warehousing absorption, and residential plotted developments.",
+    corridorIds: ["core-ghmc"],
+    relatedHandles: [
+      "@IndianTechGuide",
+      "@hydinfra",
+      "@HydUrbanRealty",
+      "@HydREGuide",
+      "@SaiKris74425063",
+    ],
+  },
+  {
     id: "rafale-fal-adibatla",
     headline:
       "India–France ₹3.25 Lakh Crore Rafale Deal Nears Closure; Hyderabad Frontrunner for Final Assembly Line",
@@ -35,30 +76,46 @@ export const intelligenceTopics: IntelligenceTopic[] = [
   {
     id: "metro-phase-i-takeover",
     headline:
-      "Telangana Completes L&T Takeover of Hyderabad Metro Phase-I; CM Presses Centre on Delayed Phase-II DPR",
+      "CM Revanth Reddy Urges Immediate Central Nod for ₹38,595-Crore Hyderabad Metro Phase-II and Announces Works to Begin in 3 Months",
     category: "Infrastructure",
-    location: "Hyderabad Citywide / Old City & Phase-II Corridors",
+    location:
+      "Hyderabad Metropolitan Region (7 proposed Phase-II corridors spanning 122.9 km)",
     whatHappened:
-      "On Dec 15, 2026, the Telangana government completed the takeover of L&T's 69-km Hyderabad Metro Phase-I, assuming ₹13,600 crore in debt and paying L&T a ₹2,000 crore one-time settlement. Meanwhile, CM Revanth Reddy pressed Union Minister Manohar Lal Khattar to fast-track Central approval for the Metro Phase-II DPR amid reported ~₹2,000 crore annual cost escalation.",
+      "Telangana CM A. Revanth Reddy met Union Housing & Urban Affairs Minister Manohar Lal Khattar in New Delhi seeking immediate clearance for the 122.9-km, ₹38,595-crore Hyderabad Metro Phase-II proposed as a 50:50 Centre–State JV. He noted more than two years of delay since DPR submission has escalated costs by about ₹2,000 crore per year, and said Telangana will wait three months for Central approval before starting Phase-II works on its own if required. This updates the earlier Phase-I takeover / Phase-II delay story; it is not a Central approval.",
     whyItMatters:
-      "Transit-oriented development and residential pricing along upcoming Metro Phase-II corridors depend heavily on Central funding clearance and execution certainty.",
+      "Metro Phase-II is a primary transit driver for peripheral appreciation. The 3-month timeline signals urgency, but analysts flagged skepticism about full-scale execution without Central equity or approvals.",
     sourceLinks: [
       "https://timesofindia.indiatimes.com/city/hyderabad/after-operating-hyderabad-metros-69-km-phase-i-for-nearly-nine-years-lt-exits-as-telangana-govt-completes-takeover-assumes-rs-13600-crore-debt-and-pays-company-rs-2000-crore-as-a-one-time-settlement/articleshow/136777918.cms",
       "https://telanganatoday.com/revanth-reddy-urges-centre-to-approve-hyderabad-metro-phase-ii",
       "https://x.com/hydinfra/status/2133060554449469630",
       "https://x.com/HydREGuide/status/2135937819801780469",
+      "https://www.thehindu.com/news/national/telangana/cm-confident-of-centres-support-to-start-metro-phase-ii-in-three-months/article71853831.ece",
+      "https://realty.economictimes.indiatimes.com/news/infrastructure/telangana-cm-seeks-early-nod-from-centre-for-hyderabad-metro-phase-ii-says-delay-costing-2000-crore-a-year/137002705",
+      "https://www.deccanchronicle.com/southern-states/telangana/cm-revanth-hyderabad-metro-phase-ii-works-to-begin-in-3-months-2017145",
+      "https://metrorailnews.in/hyderabad-metro-phase-2-revanth-reddy-annual-cost-escalation/",
+      "https://x.com/HydREGuide/status/2136084783876944367",
+      "https://x.com/HydUrbanRealty/status/2136120522832547976",
+      "https://x.com/hyderabadprop/status/2136305168019067124",
+      "https://x.com/SaiKris74425063/status/2136303482743464283",
     ],
-    publishedDetected: "24 Dec 2026, 8:47 AM IST",
-    sourceCount: 6,
+    publishedDetected:
+      "24–25 Dec 2026; Detected 25 Dec 2026, 9:15 AM IST",
+    sourceCount: 8,
     verification: "Officially confirmed",
     trendLevel: "Breaking",
     realEstateImpact:
-      "High — State ownership removes concessionaire overhang on Phase-I operations, while ongoing Central delays on Phase-II DPR (~₹2,000 Cr/yr cost escalation) directly affect appreciation timelines along proposed Airport, Old City, and suburban metro corridors.",
+      "High — Transit-led pricing depends on whether Central approval or state-backed tenders materialize within the 3-month window.",
     impactLevel: "High",
     impactExplanation:
-      "State ownership removes concessionaire overhang on Phase-I operations, while ongoing Central delays on Phase-II DPR (~₹2,000 Cr/yr cost escalation) directly affect appreciation timelines along proposed Airport, Old City, and suburban metro corridors.",
+      "Transit-led pricing depends on whether Central approval or state-backed tenders materialize within the 3-month window.",
     corridorIds: ["core-ghmc"],
-    relatedHandles: ["@hydinfra", "@HydREGuide", "@FutureHyderabad"],
+    relatedHandles: [
+      "@hydinfra",
+      "@HydREGuide",
+      "@HydUrbanRealty",
+      "@hyderabadprop",
+      "@SaiKris74425063",
+    ],
   },
   {
     id: "residential-registrations-november",
@@ -221,6 +278,34 @@ export const intelligenceTopics: IntelligenceTopic[] = [
       "A 386-acre phased HMDA auction in prime North-West Hyderabad would set a major new land-price benchmark and unlock large-scale mixed-use supply.",
     corridorIds: ["north-west"],
     relatedHandles: [],
+  },
+  {
+    id: "tg-rera-23-enforcement",
+    headline:
+      "Telangana RERA Issues Enforcement Orders in 23 Builder Violation Cases, Levying Penalties and Ordering Buyer Refunds",
+    category: "Government",
+    location:
+      "Hyderabad & HMDA Peripheral Corridors (including Puppalaguda and Velimela)",
+    whatHappened:
+      "TG RERA passed orders across 23 matters against developers for RERA Act breaches, including pre-registration bookings, collecting over 10% without registered sale agreements, selling unregistered flats/plots, and advertising unauthorised amenities. Named penalties include ₹2.10 crore on Greenspace Housing & Engineers (Marvel, Puppalaguda), ₹1.11 crore on RSR Greenway Infra (Garden View, Velimela), ₹50 lakh on Aaditri Housing, ₹25.85 lakh each on JVS Infra Developers, Myron Homes, and Sri Hara Developers (Sri Gokulam), ₹21.28 lakh on Lahari Infra Projects, ₹20.58 lakh on BGR Developers, about ₹12 lakh on Raja Infra, plus a ₹39.41 lakh refund order with 11.05% interest against Urbanrise Builders LLP.",
+    whyItMatters:
+      "Stricter enforcement against pre-launch and unregistered sales raises compliance risk for mid-tier or unregistered ventures and reinforces buyer preference for RERA-compliant developers.",
+    sourceLinks: [
+      "https://www.newindianexpress.com/states/telangana/2026/Dec/24/telangana-rera-penalises-builders-in-23-cases-orders-refunds-and-project-completion-deadlines",
+      "https://x.com/XpressHyderabad/status/2135986332245844369",
+    ],
+    publishedDetected:
+      "Published 24 Dec 2026, 4:03 AM IST; Detected 25 Dec 2026, 9:15 AM IST",
+    sourceCount: 2,
+    verification: "Officially confirmed",
+    trendLevel: "High",
+    realEstateImpact:
+      "High — Direct compliance impact on developers operating pre-launch or unregistered schemes.",
+    impactLevel: "High",
+    impactExplanation:
+      "Direct compliance impact on developers operating pre-launch or unregistered schemes.",
+    corridorIds: ["core-ghmc", "west-it"],
+    relatedHandles: ["@XpressHyderabad"],
   },
   {
     id: "hydraa-lothukunta-nabl",

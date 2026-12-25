@@ -11,6 +11,9 @@ export interface SourceRef {
 
 const NEWS_LABELS: Record<string, string> = {
   "timesofindia.indiatimes.com": "Times of India",
+  "realty.economictimes.indiatimes.com": "ET Realty",
+  "economictimes.indiatimes.com": "The Economic Times",
+  "economictimes.com": "The Economic Times",
   "indiatimes.com": "Times of India",
   "business-standard.com": "Business Standard",
   "firstpost.com": "Firstpost",
@@ -20,6 +23,11 @@ const NEWS_LABELS: Record<string, string> = {
   "telanganatribune.com": "Telangana Tribune",
   "newindianexpress.com": "The New Indian Express",
   "thenewsminute.com": "The News Minute",
+  "thehindu.com": "The Hindu",
+  "deccanchronicle.com": "Deccan Chronicle",
+  "ianslive.in": "IANS",
+  "newsmeter.in": "NewsMeter",
+  "metrorailnews.in": "Metro Rail News",
 };
 
 const OFFICIAL_HOST_MARKERS = [
@@ -32,9 +40,9 @@ const OFFICIAL_HOST_MARKERS = [
 
 function newsLabel(hostname: string): string {
   if (NEWS_LABELS[hostname]) return NEWS_LABELS[hostname];
-  const matched = Object.entries(NEWS_LABELS).find(([host]) =>
-    hostname.endsWith(`.${host}`),
-  );
+  const matched = Object.entries(NEWS_LABELS)
+    .sort((a, b) => b[0].length - a[0].length)
+    .find(([host]) => hostname.endsWith(`.${host}`));
   if (matched) return matched[1];
   return hostname
     .split(".")

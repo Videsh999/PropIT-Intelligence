@@ -20,7 +20,7 @@ export default function ExportPage() {
         <p className="mt-3 max-w-2xl text-sm leading-6 text-inksoft">
           JSON includes daily summaries, 11-field intelligence topics with
           platform-tagged sources, corridors, and the live watchlist. JSONL
-          writes one training record per clustered topic.
+          writes one training record per daily summary and clustered topic.
         </p>
       </section>
       <ExportBar />
