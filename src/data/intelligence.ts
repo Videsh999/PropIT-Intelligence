@@ -335,6 +335,72 @@ export const intelligenceTopics: IntelligenceTopic[] = [
     relatedHandles: ["@regpaper1", "@abhinavaduri9"],
   },
   {
+    id: "hyderabad-hsr-telangana-rail",
+    headline:
+      "CM Revanth Reddy Urges Centre to Finalise Three Hyderabad High-Speed Rail Corridors & Fast-Track Telangana Rail Projects",
+    category: "Infrastructure",
+    location:
+      "Hyderabad & Wider Telangana Rail Network (Hyderabad–Pune–Mumbai, Hyderabad–Bengaluru, Hyderabad–Chennai HSR; Vikarabad–Krishna, Dornakal–Gadwal, Bandar Port Freight Corridor / RRR Dry Port, 362-km Regional Ring Rail)",
+    whatHappened:
+      "On December 25, 2026, Telangana CM A. Revanth Reddy met Union Railway Minister Ashwini Vaishnaw in New Delhi seeking Centre–State talks to finalise alignments, stations, and depots for the three Union Budget 2026–27 high-speed rail corridors (alignments already submitted to NHSRCL), offering land-for-land exchange or financial support. He also sought early approval for the 130-km Vikarabad–Krishna line (estimated ₹2,750 crore), 296-km Dornakal–Gadwal line, faster survey/DPR work on the 300-km Hyderabad–Amaravati–Bandar Port freight corridor (with proposed dry port near the RRR), and action on the 362-km Regional Ring Rail. No Central approval or timeline was announced.",
+    whyItMatters:
+      "Finalised HSR station locations and a port freight link with a dry port near the RRR would shape long-term land and logistics value along the RRR belt, though for now this is a state request rather than a sanctioned catalyst.",
+    sourceLinks: [
+      "https://www.thehindu.com/news/national/telangana/revanth-reddy-urges-centre-to-fast-track-high-speed-rail-corridors/article71855995.ece",
+      "https://hyderabadmail.com/revanth-reddy-telangana-railway-projects-vikarabad-krishna-bandar-port/",
+      "https://www.thehansindia.com/news/cities/hyderabad/cm-revanth-urges-vaishnaw-expedite-high-speed-railway-projects-in-tg-1155771",
+      "https://www.aninews.in/news/national/general-news/telangana-cm-reddy-urges-ashwini-vaishnaw-to-expedite-high-speed-rail-corridors-key-railway-projects-in-state20261225184733/",
+      "https://www.hindustantimes.com/india-news/revanth-reddy-meets-ashwini-vaishnaw-urges-centre-to-fast-track-high-speed-rail-corridors-in-telangana-101798201387441.html",
+      "https://www.newindianexpress.com/states/telangana/2026/Dec/25/telangana-cm-urges-ashwini-vaishnaw-to-speed-up-approvals-for-multiple-rail-corridors",
+      "https://www.cnbctv18.com/india/telangana-cm-revanth-reddy-seeks-fast-tracking-of-high-speed-rail-corridors-key-railway-projects-20060751.htm",
+      "https://www.siasat.com/revanth-urges-vaishnaw-to-fast-track-key-telangana-rail-projects-3607823/",
+      "https://x.com/SaiKris74425063/status/2136667672721162706",
+      "https://x.com/SwarajyaMag/status/2136703033111404893",
+    ],
+    publishedDetected:
+      "Published 25–26 Dec 2026 (IST); Detected 26 Dec 2026, 12:40 PM IST",
+    sourceCount: 8,
+    verification: "Officially confirmed",
+    trendLevel: "Medium",
+    realEstateImpact:
+      "Medium — Long-term connectivity watch for future HSR station zones, the RRR / Regional Ring Rail belt, and logistics land once alignments are approved.",
+    impactLevel: "Medium",
+    impactExplanation:
+      "Long-term connectivity watch for future HSR station zones, the RRR / Regional Ring Rail belt, and logistics land once alignments are approved.",
+    corridorIds: ["core-ghmc"],
+    relatedHandles: ["@SaiKris74425063", "@SwarajyaMag"],
+  },
+  {
+    id: "wework-amgen-phoenix-equinox",
+    headline:
+      "WeWork India Signs ₹464.20-Crore Managed-Office Deal with Amgen Technology for ~3.14 Lakh Sq Ft at Phoenix Equinox",
+    category: "Investment",
+    location:
+      "Phoenix Equinox, Hyderabad (2 floors in Tower 1 and 3 floors in Tower 2)",
+    whatHappened:
+      "In an exchange filing dated December 25, 2026, WeWork India reported a 31-month managed-office agreement with Amgen Technology Private Limited covering about 3,13,633 sq ft worth ₹464.20 crore (excluding taxes), with phased handovers on Feb 15, 2027 (1,23,231 sq ft), Mar 22, 2027 (53,424 sq ft), and Jul 1, 2027 (1,36,978 sq ft). WeWork had leased the space in November 2026 and is now operating and commercialising it for Amgen.",
+    whyItMatters:
+      "A major life-sciences GCC committing to over 3 lakh sq ft reinforces Hyderabad's managed-office and Grade-A commercial demand, though it absorbs already-leased space rather than adding new supply.",
+    sourceLinks: [
+      "https://www.cnbctv18.com/market/wework-india-share-price-bags-rs-464-crore-managed-office-deal-with-hyderabad-amgen-tech-co-working-20060865.htm",
+      "https://x.com/HydUrbanRealty/status/2136678480310083728",
+      "https://x.com/ETNOWlive/status/2136441522216374775",
+      "https://x.com/abhinavaduri9/status/2136689395457761752",
+    ],
+    publishedDetected:
+      "Filing dated 25 Dec 2026; CNBC TV18 26 Dec 2026, 8:47 AM IST; Detected 26 Dec 2026, 12:40 PM IST",
+    sourceCount: 3,
+    verification: "Credibly reported",
+    trendLevel: "Medium",
+    realEstateImpact:
+      "Medium — Positive commercial and managed-office demand signal from life-sciences GCCs, without adding new supply.",
+    impactLevel: "Medium",
+    impactExplanation:
+      "Positive commercial and managed-office demand signal from life-sciences GCCs, without adding new supply.",
+    corridorIds: ["west-it"],
+    relatedHandles: ["@HydUrbanRealty", "@ETNOWlive", "@abhinavaduri9"],
+  },
+  {
     id: "trump-towers-kokapet",
     headline:
       "Trump Towers Hyderabad Sets Jan 30, 2027 Groundbreaking for Twin 65-Floor Luxury Towers in Kokapet",

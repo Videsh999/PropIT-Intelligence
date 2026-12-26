@@ -28,6 +28,11 @@ const NEWS_LABELS: Record<string, string> = {
   "ianslive.in": "IANS",
   "newsmeter.in": "NewsMeter",
   "metrorailnews.in": "Metro Rail News",
+  "thehansindia.com": "The Hans India",
+  "aninews.in": "ANI",
+  "hindustantimes.com": "Hindustan Times",
+  "cnbctv18.com": "CNBC TV18",
+  "siasat.com": "Siasat",
 };
 
 const OFFICIAL_HOST_MARKERS = [
