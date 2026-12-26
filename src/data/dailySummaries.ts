@@ -14,14 +14,87 @@ const highImpactCount = intelligenceTopics.filter(
 
 export const dailySummaries: DailySummary[] = [
   {
-    date: "25 Dec 2026",
-    dateIso: "2026-12-25",
-    scanTimeIST: "25 Dec 2026, 9:15 AM IST",
+    date: "26 Dec 2026",
+    dateIso: "2026-12-26",
+    scanTimeIST: "26 Dec 2026, 12:40 PM IST",
     accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
     trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
     topicsCount: intelligenceTopics.length,
     breakingCount,
     highImpactCount,
+    executiveSummary:
+      "PropIT Intelligence completed the 26 Dec 2026 scan at 12:40 PM IST with 15 clustered Hyderabad developments, including 3 Breaking signals and 10 High-Impact items. @propitIndia still follows 17 accounts, with none newly followed since 25 Dec 2026. No breaking approvals or policy decisions landed between Dec 25 morning and midday Dec 26. Two new Medium-trend developments were added: CM A. Revanth Reddy's push for three Hyderabad high-speed rail corridors and Telangana rail projects (a state request, not a Central approval), and WeWork India's ₹464.20-crore managed-office deal with Amgen Technology at Phoenix Equinox. Continuing or recirculated items were noted in the log only and were not duplicated as new topics. Routine project ads and festive posts were filtered out.",
+    keyMovements: [
+      "@propitIndia still follows 17 accounts; none were newly followed since 25 Dec 2026.",
+      "No breaking approvals or policy decisions landed between Dec 25 morning and midday Dec 26.",
+      "Medium: CM A. Revanth Reddy urged the Centre to finalise three Hyderabad high-speed rail corridors and fast-track Telangana rail projects. This is a state request, not a Central approval.",
+      "Medium: WeWork India signed a ₹464.20-crore managed-office deal with Amgen Technology for about 3.14 lakh sq ft at Phoenix Equinox.",
+      "Continuing or recirculated items noted in the log only, not duplicated as new topics: Metro Phase-II 3-month target commentary, NH-65 six-laning recirculation, later reporting of the Dec 23 TG RERA Medak refund order, GCC year-end commentary, a US offshoring memo watch item, and an unverified single-source Kismatpur 100-ft road post.",
+      "Routine project ads and festive posts were filtered out of the clustered topic set.",
+    ],
+    corridorHighlights: [
+      {
+        corridorId: "south-airport",
+        corridorName: "South / Airport",
+        highlight:
+          "No new 26 Dec catalyst was clustered for Shamshabad–Adibatla; the Rafale Final Assembly Line thread remains contingent and unsigned.",
+      },
+      {
+        corridorId: "west-it",
+        corridorName: "West IT Corridor",
+        highlight:
+          "WeWork India's ₹464.20-crore managed-office deal with Amgen Technology at Phoenix Equinox is a commercial demand signal for already-leased Grade-A space, not new supply. GCC year-end commentary was recirculated coverage, not a new break.",
+      },
+      {
+        corridorId: "core-ghmc",
+        corridorName: "Core GHMC",
+        highlight:
+          "The CM's request to finalise three Hyderabad high-speed rail corridors and fast-track Telangana rail projects is a state request, not a Central approval. Metro Phase-II 3-month target commentary and NH-65 six-laning recirculation were noted in the log only.",
+      },
+      {
+        corridorId: "north-west",
+        corridorName: "North-West",
+        highlight:
+          "No new 26 Dec clustered development was added for Miyapur; the 386-acre HMDA auction plan remains the standing land-price watch item.",
+      },
+      {
+        corridorId: "north-east",
+        corridorName: "North-East",
+        highlight:
+          "No new 26 Dec clustered development was added for Genome Valley; the Matrix Pharmacorp R&D centre remains the standing life-sciences item.",
+      },
+      {
+        corridorId: "outer-south-west",
+        corridorName: "Outer South-West",
+        highlight:
+          "No new 26 Dec clustered development was added for Chandanvelly–Hayathabad; the data-centre pipeline remains the standing industrial land item.",
+      },
+    ],
+    actionTakeaways: [
+      "Separate state requests from Central approvals: the Hyderabad high-speed rail and Telangana rail push is a request, and no Central approval or timeline was announced.",
+      "Separate tenant commitments to already-leased space from new supply: the WeWork–Amgen Phoenix Equinox deal commercialises space WeWork leased in November 2026.",
+      "Separate later reporting of older RERA orders from new enforcement waves; the Dec 23 TG RERA Medak refund order was later reporting, not a new clustered topic.",
+      "Do not treat Metro Phase-II 3-month target commentary, NH-65 six-laning recirculation, GCC year-end commentary, the US offshoring memo watch item, or the unverified single-source Kismatpur 100-ft road post as new breaks.",
+      "@propitIndia still follows 17 accounts, with none newly followed since 25 Dec 2026.",
+    ],
+    verificationNotes: [
+      "Intelligence topics last verified at 26 Dec 2026, 12:40 PM IST. Following-list sync remains 24 Dec 2026, 4:25 PM IST.",
+      "@propitIndia still follows 17 accounts; none newly followed since 25 Dec 2026.",
+      "No breaking approvals or policy decisions landed between Dec 25 morning and midday Dec 26.",
+      "Metro Phase-II commentary, NH-65 recirculation, later reporting of the Dec 23 TG RERA Medak refund order, GCC year-end commentary, the US offshoring memo watch item, and the unverified single-source Kismatpur 100-ft road post were logged only and not added as new topics.",
+      "Routine project ads and festive posts were filtered out.",
+      "This desk remains read-only: research, discovery, verification, and clustering only.",
+    ],
+  },
+  {
+    date: "25 Dec 2026",
+    dateIso: "2026-12-25",
+    scanTimeIST: "25 Dec 2026, 9:15 AM IST",
+    accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
+    trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
+    topicsCount: 13,
+    breakingCount: 3,
+    highImpactCount: 10,
     executiveSummary:
       "PropIT Intelligence completed the 25 Dec 2026 scan at 9:15 AM IST with 13 clustered Hyderabad developments, including 3 Breaking signals and 10 High-Impact items. @propitIndia still follows 17 accounts, with none newly followed since 24 Dec. East Hyderabad is the main new catalyst after the Cabinet approved six-laning of the NH-65 Hyderabad–Vijayawada corridor. Metro Phase-II is an update with a 3-month start target, not a Central approval. TG RERA issued enforcement orders in 23 builder violation cases. HYDRAA Lothukunta coverage and GCC office-leasing posts are continuing or recirculated coverage of earlier December items, not new breaks. Routine ads and recycled stories were filtered out.",
     keyMovements: [
