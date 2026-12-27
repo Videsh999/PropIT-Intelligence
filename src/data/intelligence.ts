@@ -81,9 +81,9 @@ export const intelligenceTopics: IntelligenceTopic[] = [
     location:
       "Hyderabad Metropolitan Region (7 proposed Phase-II corridors spanning 122.9 km)",
     whatHappened:
-      "Telangana CM A. Revanth Reddy met Union Housing & Urban Affairs Minister Manohar Lal Khattar in New Delhi seeking immediate clearance for the 122.9-km, ₹38,595-crore Hyderabad Metro Phase-II proposed as a 50:50 Centre–State JV. He noted more than two years of delay since DPR submission has escalated costs by about ₹2,000 crore per year, and said Telangana will wait three months for Central approval before starting Phase-II works on its own if required. This updates the earlier Phase-I takeover / Phase-II delay story; it is not a Central approval.",
+      "Telangana CM A. Revanth Reddy met Union Housing & Urban Affairs Minister Manohar Lal Khattar in New Delhi seeking immediate clearance for the 122.9-km, ₹38,595-crore Hyderabad Metro Phase-II proposed as a 50:50 Centre–State JV. He noted more than two years of delay since DPR submission has escalated costs by about ₹2,000 crore per year, and said Telangana will wait three months for Central approval before starting Phase-II works on its own if required. This updates the earlier Phase-I takeover / Phase-II delay story; it is not a Central approval. Update (26 Dec 2026): Deccan Chronicle, citing official sources, reports the state will wait until March 2027 for Central approval and plans to begin Phase-II work in April 2027 even without Central funding. Low-interest loans are the preferred route (Phase I was funded by PFC at ~7%); otherwise the state may monetise part of the nearly 200 acres held by HMRL in Miyapur, Uppal and Falaknuma. Implementation model and funding pattern are not yet finalised. Corridors: Nagole–Shamshabad Airport (36.8 km), Raidurg–Kokapet Neopolis (11.6 km), MGBS–Chandrayangutta (7.5 km), Miyapur–Patancheru (13.4 km), LB Nagar–Hayathnagar (7.1 km), JBS–Medchal (24.5 km), JBS–Shamirpet (22 km). The self-funding/land-monetisation plan is credibly reported, not officially announced.",
     whyItMatters:
-      "Metro Phase-II is a primary transit driver for peripheral appreciation. The 3-month timeline signals urgency, but analysts flagged skepticism about full-scale execution without Central equity or approvals.",
+      "Metro Phase-II is a primary transit driver for peripheral appreciation. The 3-month timeline signals urgency, but analysts flagged skepticism about full-scale execution without Central equity or approvals. Possible HMRL land monetisation at Miyapur, Uppal and Falaknuma could bring large land parcels to market near existing metro stations.",
     sourceLinks: [
       "https://timesofindia.indiatimes.com/city/hyderabad/after-operating-hyderabad-metros-69-km-phase-i-for-nearly-nine-years-lt-exits-as-telangana-govt-completes-takeover-assumes-rs-13600-crore-debt-and-pays-company-rs-2000-crore-as-a-one-time-settlement/articleshow/136777918.cms",
       "https://telanganatoday.com/revanth-reddy-urges-centre-to-approve-hyderabad-metro-phase-ii",
@@ -97,10 +97,11 @@ export const intelligenceTopics: IntelligenceTopic[] = [
       "https://x.com/HydUrbanRealty/status/2136120522832547976",
       "https://x.com/hyderabadprop/status/2136305168019067124",
       "https://x.com/SaiKris74425063/status/2136303482743464283",
+      "https://www.deccanchronicle.com/southern-states/telangana/telangana-eyes-own-funding-for-metro-phase-ii-2017674",
     ],
     publishedDetected:
-      "24–25 Dec 2026; Detected 25 Dec 2026, 9:15 AM IST",
-    sourceCount: 8,
+      "24–25 Dec 2026; Detected 25 Dec 2026, 9:15 AM IST; Updated 26 Dec 2026, 10:11 PM IST (Deccan Chronicle); Detected 27 Dec 2026, 9:25 AM IST",
+    sourceCount: 9,
     verification: "Officially confirmed",
     trendLevel: "Breaking",
     realEstateImpact:
@@ -152,16 +153,18 @@ export const intelligenceTopics: IntelligenceTopic[] = [
     category: "Investment",
     location: "Chandanvelly–Hayathabad (Outer South-West Hyderabad)",
     whatHappened:
-      "Telangana Global Summit 2026 attracted ₹9.70 lakh crore in investment MoU pledges, with data centres accounting for ₹4.30 lakh crore. The Chandanvelly–Hayathabad corridor now aggregates ~3 GW of existing and planned capacity across AWS, Microsoft, CtrlS, AdaniConnex, TCS Hypervault, Airtel Nxtra, and Blackstone's Infisphere.",
+      "Telangana Global Summit 2026 attracted ₹9.70 lakh crore in investment MoU pledges, with data centres accounting for ₹4.30 lakh crore. The Chandanvelly–Hayathabad corridor now aggregates ~3 GW of existing and planned capacity across AWS, Microsoft, CtrlS, AdaniConnex, TCS Hypervault, Airtel Nxtra, and Blackstone's Infisphere. Watch item (26 Dec 2026, single source): Andhra Jyothy, citing reliable sources, reports the Telangana government is considering a 'deemed-to-be licence', SEZ status and open-market power purchase permission for upcoming data centres, to be discussed at an upcoming Cabinet meeting. The state energy department estimates data-centre demand could reach 13,802 MW by 2032 if all MoUs materialise; 2026 summit MoUs covered 11,075 MW of data-centre capacity. This is a proposal under consideration, not a decision.",
     whyItMatters:
       "Hyperscale data centres require contiguous industrial land, dedicated substations, and fibre corridors, anchoring institutional capital in South-West Hyderabad. Note: Summit figures represent MoU pledges rather than disbursed capital.",
     sourceLinks: [
       "https://www.business-standard.com/economy/news/telangana-attracts-9-7-trillion-investment-pledges-at-global-summit-2026-126120901246_1.html",
       "https://www.business-standard.com/economy/news/data-centres-lead-3-trillion-investment-push-at-telangana-global-summit-126120801388_1.html",
       "https://x.com/HydREGuide/status/2135037395573837908",
+      "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-plans-deemed-licence-sez-status-data-centres-open-market-power-purchase-1589388.html",
     ],
-    publishedDetected: "21 Dec 2026, 9:09 PM IST",
-    sourceCount: 3,
+    publishedDetected:
+      "21 Dec 2026, 9:09 PM IST; Policy watch reported 26 Dec 2026, 5:42 AM IST (Andhra Jyothy); Detected 27 Dec 2026, 9:25 AM IST",
+    sourceCount: 4,
     verification: "Officially confirmed",
     trendLevel: "High",
     realEstateImpact:
@@ -333,6 +336,37 @@ export const intelligenceTopics: IntelligenceTopic[] = [
       "Judicial scrutiny clarifies legal boundaries on HYDRAA land enforcement, while new NABL testing labs raise quality compliance standards for urban projects.",
     corridorIds: ["core-ghmc"],
     relatedHandles: ["@regpaper1", "@abhinavaduri9"],
+  },
+  {
+    id: "hyderabad-airport-102-destinations",
+    headline:
+      "GMR Hyderabad International Airport Crosses 100-Destination Milestone in 2026, Now Connecting 102 Destinations Across 19 Countries",
+    category: "Infrastructure",
+    location:
+      "Rajiv Gandhi International Airport, Shamshabad (South / Airport corridor)",
+    whatHappened:
+      "Per a GMR Hyderabad International Airport release, the airport crossed the 100-destination mark in calendar 2026 and now connects 102 destinations (74 domestic, 28 international) across 19 countries with 35 airline partners. 2026 additions include direct services to Tashkent (first direct South India–Central Asia link), Solapur and Jewar, resumed flights to Phuket, Malé and Bangkok (Don Mueang), and new international airline partners Centrum Air and flyadeal.",
+    whyItMatters:
+      "Wider air connectivity strengthens Hyderabad's pull for GCCs, global business travel and hospitality, and reinforces the Shamshabad / GMR Aerocity airport-city ecosystem (warehousing, logistics, hotels, offices) that is already a South Hyderabad growth driver.",
+    sourceLinks: [
+      "https://www.thehindubusinessline.com/economy/logistics/gmr-hyd-intl-airport-crosses-100-destination-milestone/article71858689.ece",
+      "https://telanganatoday.com/hyderabad-airport-crosses-100-destinations",
+      "https://www.cnbctv18.com/business/aviation/gmr-aero-led-hyderabad-airport-crosses-100-destination-milestone-20061018.htm",
+      "https://x.com/hydinfra/status/2136826671982661697",
+      "https://x.com/FutureHyderabad/status/2137028749904294379",
+    ],
+    publishedDetected:
+      "Published 26 Dec 2026, 2:59 PM IST (BusinessLine); Detected 27 Dec 2026, 9:25 AM IST",
+    sourceCount: 5,
+    verification: "Officially confirmed",
+    trendLevel: "Medium",
+    realEstateImpact:
+      "Medium — supportive demand signal for the Shamshabad / airport corridor and GMR Aerocity; a milestone, not a new capex project.",
+    impactLevel: "Medium",
+    impactExplanation:
+      "Supportive demand signal for the Shamshabad / airport corridor and GMR Aerocity; a milestone, not a new capex project.",
+    corridorIds: ["south-airport"],
+    relatedHandles: ["@hydinfra", "@FutureHyderabad"],
   },
   {
     id: "hyderabad-hsr-telangana-rail",

@@ -33,6 +33,8 @@ const NEWS_LABELS: Record<string, string> = {
   "hindustantimes.com": "Hindustan Times",
   "cnbctv18.com": "CNBC TV18",
   "siasat.com": "Siasat",
+  "thehindubusinessline.com": "BusinessLine",
+  "andhrajyothy.com": "Andhra Jyothy",
 };
 
 const OFFICIAL_HOST_MARKERS = [

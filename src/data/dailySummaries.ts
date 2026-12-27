@@ -14,14 +14,86 @@ const highImpactCount = intelligenceTopics.filter(
 
 export const dailySummaries: DailySummary[] = [
   {
-    date: "26 Dec 2026",
-    dateIso: "2026-12-26",
-    scanTimeIST: "26 Dec 2026, 12:40 PM IST",
+    date: "27 Dec 2026",
+    dateIso: "2026-12-27",
+    scanTimeIST: "27 Dec 2026, 9:25 AM IST",
     accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
     trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
     topicsCount: intelligenceTopics.length,
     breakingCount,
     highImpactCount,
+    executiveSummary:
+      "PropIT Intelligence completed the 27 Dec 2026 scan at 9:25 AM IST. @propitIndia still follows 17 accounts, with none newly followed since 26 Dec 2026. It was a quiet weekend window with no breaking approvals or new policy decisions. One new Medium-trend topic was added: GMR Hyderabad International Airport crossing 102 destinations in 2026. Two existing topics were updated in place: Metro Phase-II (state plans to self-fund from April 2027 via loans or HMRL land monetisation if the Centre delays) and the data-centre pipeline (single-source report of a proposed deemed-licence/SEZ/open-market power regime). Routine project ads, promotional posts and non-Hyderabad national news were filtered out.",
+    keyMovements: [
+      "@propitIndia still follows 17 accounts; none were newly followed since 26 Dec 2026.",
+      "No breaking approvals or policy decisions landed in the 26–27 Dec window.",
+      "Medium (new): Hyderabad Airport crossed 100 destinations in 2026 — 102 destinations (74 domestic, 28 international) across 19 countries, 35 airlines.",
+      "Update: Telangana will wait until March 2027 for the Centre on Metro Phase-II and plans to start work in April 2027; low-interest loans preferred, else monetising part of ~200 acres of HMRL land at Miyapur, Uppal and Falaknuma (credibly reported).",
+      "Watch: Telangana reportedly weighing deemed-to-be licence, SEZ status and open-market power purchase for data centres; Cabinet to discuss (single source, unconfirmed).",
+      "Continuing / filtered (log only, not new topics): TG RERA's ₹31.8 lakh penalty on Tripura Constructions for an unregistered 104-acre Medak plot layout (reported 25 Dec, continues the RERA enforcement thread); recirculated ORR Exit-15 / Neopolis and GCC commentary; Auro Sapphire Kondapur launch promotion.",
+    ],
+    corridorHighlights: [
+      {
+        corridorId: "south-airport",
+        corridorName: "South / Airport",
+        highlight:
+          "Airport's 102-destination milestone reinforces the Shamshabad–GMR Aerocity ecosystem; proposed Nagole–Airport Metro corridor stays on the April 2027 start plan.",
+      },
+      {
+        corridorId: "west-it",
+        corridorName: "West IT Corridor",
+        highlight:
+          "No new West IT catalyst; Raidurg–Kokapet Neopolis Metro corridor remains part of the Phase-II funding plan.",
+      },
+      {
+        corridorId: "core-ghmc",
+        corridorName: "Core GHMC",
+        highlight:
+          "Possible HMRL land monetisation at Uppal flagged as a Phase-II funding option.",
+      },
+      {
+        corridorId: "north-west",
+        corridorName: "North-West",
+        highlight:
+          "Possible HMRL land monetisation at Miyapur flagged as a Phase-II funding option.",
+      },
+      {
+        corridorId: "north-east",
+        corridorName: "North-East",
+        highlight:
+          "No new 27 Dec clustered development was added for Genome Valley.",
+      },
+      {
+        corridorId: "outer-south-west",
+        corridorName: "Outer South-West",
+        highlight:
+          "Single-source watch item on a proposed deemed-to-be licence, SEZ status and open-market power purchase for data centres; Cabinet to discuss. This is a proposal under consideration, not a decision.",
+      },
+    ],
+    actionTakeaways: [
+      "Treat state self-funding/land-monetisation plans as 'credibly reported' until a GO or Cabinet decision is published.",
+      "Airport connectivity milestones are demand signals, not supply events.",
+      "Single-source policy proposals belong as watch items on existing topics, not new topics.",
+    ],
+    verificationNotes: [
+      "Intelligence topics last verified at 27 Dec 2026, 9:25 AM IST. Following-list sync remains 24 Dec 2026, 4:25 PM IST.",
+      "@propitIndia still follows 17 accounts; none newly followed since 26 Dec 2026. @rkproperties8 and @AdarAspire stay on the saved watchlist though not in the live following list.",
+      "No breaking approvals or new policy decisions landed in the 26 Dec 2026 ~9:20 AM IST to 27 Dec 2026 ~9:20 AM IST window.",
+      "Metro Phase-II self-funding/land-monetisation is credibly reported, not officially announced. The data-centre deemed-licence/SEZ/open-market power item is a single-source proposal under consideration, not a decision.",
+      "TG RERA's ₹31.8 lakh penalty on Tripura Constructions, recirculated ORR Exit-15 / Neopolis and GCC commentary, and the Auro Sapphire Kondapur launch promotion were logged only and not added as new topics.",
+      "Routine project ads, promotional posts and non-Hyderabad national news were filtered out.",
+      "This desk remains read-only: research, discovery, verification, and clustering only.",
+    ],
+  },
+  {
+    date: "26 Dec 2026",
+    dateIso: "2026-12-26",
+    scanTimeIST: "26 Dec 2026, 12:40 PM IST",
+    accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
+    trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
+    topicsCount: 15,
+    breakingCount: 3,
+    highImpactCount: 10,
     executiveSummary:
       "PropIT Intelligence completed the 26 Dec 2026 scan at 12:40 PM IST with 15 clustered Hyderabad developments, including 3 Breaking signals and 10 High-Impact items. @propitIndia still follows 17 accounts, with none newly followed since 25 Dec 2026. No breaking approvals or policy decisions landed between Dec 25 morning and midday Dec 26. Two new Medium-trend developments were added: CM A. Revanth Reddy's push for three Hyderabad high-speed rail corridors and Telangana rail projects (a state request, not a Central approval), and WeWork India's ₹464.20-crore managed-office deal with Amgen Technology at Phoenix Equinox. Continuing or recirculated items were noted in the log only and were not duplicated as new topics. Routine project ads and festive posts were filtered out.",
     keyMovements: [

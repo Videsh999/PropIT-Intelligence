@@ -99,9 +99,9 @@ export interface DailySummary {
   verificationNotes: string[];
 }
 
-export const LAST_VERIFIED_SCAN = "26 Dec 2026, 12:40 PM IST";
+export const LAST_VERIFIED_SCAN = "27 Dec 2026, 9:25 AM IST";
 export const LAST_VERIFIED_SCAN_FULL =
-  "26 Dec 2026, 12:40 PM IST (UTC+5:30)";
+  "27 Dec 2026, 9:25 AM IST (UTC+5:30)";
 export const FOLLOWING_SYNCED_AT = "24 Dec 2026, 4:25 PM IST";
 export const FOLLOWING_SYNCED_AT_FULL =
   "24 Dec 2026, 4:25 PM IST (UTC+5:30)";
