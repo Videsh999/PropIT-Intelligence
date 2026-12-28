@@ -35,6 +35,8 @@ const NEWS_LABELS: Record<string, string> = {
   "siasat.com": "Siasat",
   "thehindubusinessline.com": "BusinessLine",
   "andhrajyothy.com": "Andhra Jyothy",
+  "dailypioneer.com": "The Daily Pioneer",
+  "wrenews.com": "WREN News",
 };
 
 const OFFICIAL_HOST_MARKERS = [

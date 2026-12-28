@@ -338,6 +338,36 @@ export const intelligenceTopics: IntelligenceTopic[] = [
     relatedHandles: ["@regpaper1", "@abhinavaduri9"],
   },
   {
+    id: "propequity-q4-2026-housing-sales",
+    headline:
+      "PropEquity: Hyderabad Q4 2026 Housing Sales Dip 3% YoY to 13,498 Units as Top-9-City Sales Fall 8% and New Supply Drops 16%",
+    category: "Market Trend",
+    location: "Hyderabad (citywide)",
+    whatHappened:
+      "PropEquity data reported on 26 Dec 2026 shows housing sales across India's top 9 cities fell 8% YoY to 1,02,818 units in Oct–Dec 2026, while new supply fell 16% to 95,008 units. Hyderabad sales dipped 3% to 13,498 units from 13,901. Bengaluru rose 2% to 16,270, Chennai rose 1% to 5,045, Mumbai fell 6% to 10,498, Pune fell 5% to 19,397, and Delhi-NCR fell 22%.",
+    whyItMatters:
+      "Hyderabad's 3% dip is milder than the 8% national decline, which suggests demand is cooling but holding. Read alongside the November registrations fall (27% YoY) and softer West-corridor resale quotes, it points to buyer-favourable pricing and more cautious developer launches. Lower national new supply could help existing inventory get absorbed.",
+    sourceLinks: [
+      "https://www.business-standard.com/industry/news/housing-sales-fall-8-to-103-000-units-across-9-cities-in-oct-dec-report-126122600464_1.html",
+      "https://www.hindustantimes.com/real-estate/housing-sales-in-top-nine-cities-fall-8-to-1-03-lakh-units-in-q4-2026-delhi-ncr-leads-decline-propequity-101798284564503.html",
+      "https://dailypioneer.com/business/housing-sales-fall-8-across-9-cities-in-q4-as-fresh-supply-declines",
+      "https://wrenews.com/propequity-reports-housing-sales-across-indias-top-nine-cities-fell-8-to-102818-units-in-october-december-as-new-launches-dropped-16/",
+      "https://x.com/hyderabadprop/status/2137385598830903376",
+    ],
+    publishedDetected:
+      "Reported 26 Dec 2026 (Business Standard, Hindustan Times, The Daily Pioneer); @hyderabadprop post 28 Dec 2026, 8:40 AM IST; Detected 28 Dec 2026, 9:35 AM IST",
+    sourceCount: 4,
+    verification: "Credibly reported",
+    trendLevel: "Medium",
+    realEstateImpact:
+      "Medium — A moderate citywide demand cooling signal, milder than the national trend. It supports buyer negotiating power, not a price collapse.",
+    impactLevel: "Medium",
+    impactExplanation:
+      "A moderate citywide demand cooling signal, milder than the national trend. It supports buyer negotiating power, not a price collapse.",
+    corridorIds: ["core-ghmc", "west-it"],
+    relatedHandles: ["@hyderabadprop"],
+  },
+  {
     id: "hyderabad-airport-102-destinations",
     headline:
       "GMR Hyderabad International Airport Crosses 100-Destination Milestone in 2026, Now Connecting 102 Destinations Across 19 Countries",
@@ -407,32 +437,43 @@ export const intelligenceTopics: IntelligenceTopic[] = [
   {
     id: "wework-amgen-phoenix-equinox",
     headline:
-      "WeWork India Signs ₹464.20-Crore Managed-Office Deal with Amgen Technology for ~3.14 Lakh Sq Ft at Phoenix Equinox",
+      "Amgen Becomes Hyderabad's Largest Life Sciences GCC by Office Footprint (~8.14 Lakh Sq Ft) After ₹464.20-Crore WeWork Deal at Phoenix Equinox",
     category: "Investment",
     location:
       "Phoenix Equinox, Hyderabad (2 floors in Tower 1 and 3 floors in Tower 2)",
     whatHappened:
-      "In an exchange filing dated December 25, 2026, WeWork India reported a 31-month managed-office agreement with Amgen Technology Private Limited covering about 3,13,633 sq ft worth ₹464.20 crore (excluding taxes), with phased handovers on Feb 15, 2027 (1,23,231 sq ft), Mar 22, 2027 (53,424 sq ft), and Jul 1, 2027 (1,36,978 sq ft). WeWork had leased the space in November 2026 and is now operating and commercialising it for Amgen.",
+      "In an exchange filing dated December 25, 2026, WeWork India reported a 31-month managed-office agreement with Amgen Technology Private Limited covering about 3,13,633 sq ft worth ₹464.20 crore (excluding taxes), with phased handovers on Feb 15, 2027 (1,23,231 sq ft), Mar 22, 2027 (53,424 sq ft), and Jul 1, 2027 (1,36,978 sq ft). WeWork had leased the space in November 2026 and is now operating and commercialising it for Amgen. Update 28 Dec 2026: Following the 3.14 lakh sq ft WeWork managed-office deal, Amgen's total leased Hyderabad footprint is reported at about 8.14 lakh sq ft, including about 5 lakh sq ft already leased at RMZ Spire. Watchlist accounts report this overtakes Novartis (about 8 lakh sq ft), making Amgen the city's largest life sciences GCC by office space. @HydREGuide calculates the ₹464 crore, 31-month deal works out to about ₹474/sq ft/month. That figure is the account's own analysis and has not been independently verified.",
     whyItMatters:
-      "A major life-sciences GCC committing to over 3 lakh sq ft reinforces Hyderabad's managed-office and Grade-A commercial demand, though it absorbs already-leased space rather than adding new supply.",
+      "A major life-sciences GCC committing to over 3 lakh sq ft reinforces Hyderabad's managed-office and Grade-A commercial demand, though it absorbs already-leased space rather than adding new supply. A life sciences GCC overtaking Novartis on footprint strengthens Hyderabad's position as India's life sciences GCC hub and supports premium West-corridor Grade-A and managed-office rents.",
     sourceLinks: [
       "https://www.cnbctv18.com/market/wework-india-share-price-bags-rs-464-crore-managed-office-deal-with-hyderabad-amgen-tech-co-working-20060865.htm",
       "https://x.com/HydUrbanRealty/status/2136678480310083728",
       "https://x.com/ETNOWlive/status/2136441522216374775",
       "https://x.com/abhinavaduri9/status/2136689395457761752",
+      "https://x.com/HydREGuide/status/2137181236200349710",
+      "https://x.com/FutureHyderabad/status/2137381637004640293",
+      "https://x.com/mtree_hyd/status/2137201753628278864",
+      "https://m.economictimes.com/industry/services/property-/-cstruction/amgen-expands-global-capability-centre-in-hyderabad-with-500000-sq-ft-lease/articleshow/117945589.cms",
     ],
     publishedDetected:
-      "Filing dated 25 Dec 2026; CNBC TV18 26 Dec 2026, 8:47 AM IST; Detected 26 Dec 2026, 12:40 PM IST",
-    sourceCount: 3,
+      "Filing dated 25 Dec 2026; CNBC TV18 26 Dec 2026, 8:47 AM IST; footprint update via @HydREGuide 27 Dec 2026, 7:08 PM IST and @FutureHyderabad 28 Dec 2026, 8:24 AM IST; Detected 28 Dec 2026, 9:35 AM IST",
+    sourceCount: 4,
     verification: "Credibly reported",
-    trendLevel: "Medium",
+    trendLevel: "High",
     realEstateImpact:
-      "Medium — Positive commercial and managed-office demand signal from life-sciences GCCs, without adding new supply.",
+      "Medium — A life sciences GCC overtaking Novartis on footprint strengthens Hyderabad's position as India's life sciences GCC hub and supports premium West-corridor Grade-A and managed-office rents.",
     impactLevel: "Medium",
     impactExplanation:
-      "Positive commercial and managed-office demand signal from life-sciences GCCs, without adding new supply.",
+      "A life sciences GCC overtaking Novartis on footprint strengthens Hyderabad's position as India's life sciences GCC hub and supports premium West-corridor Grade-A and managed-office rents.",
     corridorIds: ["west-it"],
-    relatedHandles: ["@HydUrbanRealty", "@ETNOWlive", "@abhinavaduri9"],
+    relatedHandles: [
+      "@HydUrbanRealty",
+      "@ETNOWlive",
+      "@abhinavaduri9",
+      "@HydREGuide",
+      "@FutureHyderabad",
+      "@mtree_hyd",
+    ],
   },
   {
     id: "trump-towers-kokapet",
