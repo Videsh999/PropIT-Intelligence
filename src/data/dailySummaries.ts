@@ -14,14 +14,80 @@ const highImpactCount = intelligenceTopics.filter(
 
 export const dailySummaries: DailySummary[] = [
   {
-    date: "27 Dec 2026",
-    dateIso: "2026-12-27",
-    scanTimeIST: "27 Dec 2026, 9:25 AM IST",
+    date: "28 Dec 2026",
+    dateIso: "2026-12-28",
+    scanTimeIST: "28 Dec 2026, 9:35 AM IST",
     accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
     trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
     topicsCount: intelligenceTopics.length,
     breakingCount,
     highImpactCount,
+    executiveSummary:
+      "PropIT Intelligence completed the 28 Dec 2026 scan at 9:35 AM IST. @propitIndia still follows 17 accounts, with none newly followed since 27 Dec 2026. There were no breaking approvals or new policy decisions in the window. One new Medium-trend topic was added: PropEquity's Q4 2026 data showing Hyderabad housing sales down 3% YoY to 13,498 units, against an 8% national fall. One topic was updated in place: Amgen's Hyderabad footprint reaching about 8.14 lakh sq ft, reported as the city's largest life sciences GCC. Routine project ads, promotional posts and non-Hyderabad national news were filtered out.",
+    keyMovements: [
+      "@propitIndia still follows 17 accounts; none were newly followed since 27 Dec 2026.",
+      "No breaking approvals or new policy decisions landed in the 27 Dec ~9:20 AM IST to 28 Dec ~9:20 AM IST window.",
+      "Medium (new): PropEquity Q4 2026 — Hyderabad sales -3% YoY to 13,498 units (from 13,901); top 9 cities -8% to 1,02,818; new supply -16% to 95,008 (credibly reported).",
+      "Update: Amgen's total Hyderabad footprint is reported at about 8.14 lakh sq ft (about 5 lakh at RMZ Spire plus 3.14 lakh at WeWork Phoenix Equinox), overtaking Novartis (about 8 lakh) as the largest life sciences GCC. This comes from social analysis and is not officially confirmed.",
+      "Watch (continuing, log only): Section 22-A prohibited-list impasse. On 27 Dec, BRS leader T. Harish Rao alleged delays in delisting DTCP-approved plots in a Sangareddy layout (Deccan Chronicle: https://www.deccanchronicle.com/southern-states/telangana/harish-rao-questions-delays-in-delisting-dtcp-approved-plots-from-22-a-list-2017861). Realtors sought a time-bound resolution (The Hindu, 22 Dec: https://www.thehindu.com/news/national/telangana/property-owners-await-relief-from-section-22-a-restrictions-realtors-seek-time-bound-resolution/article71845105.ece). No new government decision.",
+      "Continuing (log only): Telangana's year-end report claims 10.7% growth and ₹9.7 lakh crore in investment proposals (Deccan Chronicle, 27 Dec: https://www.deccanchronicle.com/southern-states/telangana/telangana-government-claims-107-growth-rs-97-lakh-crore-investment-proposals-2017834). This continues the Global Summit topic. CM's line that Future City road connectivity will be done in 3 months was recirculated by @HydUrbanRealty (https://x.com/HydUrbanRealty/status/2137119418832617963).",
+      "Filtered (no new topics): Osman Nagar–Gopanapally project launch promotions (DSR Altitudes, Raghava Wave, Radhey Skyverse), Propgo listing ads, Trump Towers Kokapet listing posts, recirculated NH-65 and Budvel trumpet interchange posts, and non-Hyderabad national news.",
+    ],
+    corridorHighlights: [
+      {
+        corridorId: "west-it",
+        corridorName: "West IT Corridor",
+        highlight:
+          "Amgen's reported ~8.14 lakh sq ft footprint (RMZ Spire plus WeWork Phoenix Equinox) reinforces life sciences GCC demand for Grade-A and managed office space. A cluster of Osman Nagar–Gopanapally launches was promotional only.",
+      },
+      {
+        corridorId: "south-airport",
+        corridorName: "South / Airport",
+        highlight:
+          "CM's 3-month Future City road connectivity target recirculated (continuing). Budvel trumpet interchange posts were recirculated promotion, not new approvals.",
+      },
+      {
+        corridorId: "core-ghmc",
+        corridorName: "Core GHMC",
+        highlight: "No new 28 Dec clustered development.",
+      },
+      {
+        corridorId: "north-west",
+        corridorName: "North-West",
+        highlight: "No new 28 Dec clustered development.",
+      },
+      {
+        corridorId: "north-east",
+        corridorName: "North-East",
+        highlight: "No new 28 Dec clustered development.",
+      },
+      {
+        corridorId: "outer-south-west",
+        corridorName: "Outer South-West",
+        highlight:
+          "Section 22-A delisting delays (Sangareddy layout) remain a watch item for plotted-development buyers.",
+      },
+    ],
+    actionTakeaways: [
+      "Hyderabad's Q4 sales held up better than the national trend (-3% vs -8%); treat it as cooling, not a collapse.",
+      "GCC footprint rankings from social accounts stay 'credibly reported' until a company or broker confirms them.",
+      "22-A delisting remains a title-risk issue for plotted layouts; check the prohibited-list status before any purchase.",
+    ],
+    verificationNotes: [
+      "Intelligence topics last verified at 28 Dec 2026, 9:35 AM IST. @propitIndia following list re-checked live at 28 Dec 2026, about 9:20 AM IST: 17 accounts, unchanged.",
+      "PropEquity figures come from 4 outlets citing the same PropEquity dataset (one primary source).",
+      "The Amgen 'largest life sciences GCC' ranking and the ₹474/sq ft/month figure come from social analysis (@HydREGuide, @FutureHyderabad) and are not officially confirmed.",
+    ],
+  },
+  {
+    date: "27 Dec 2026",
+    dateIso: "2026-12-27",
+    scanTimeIST: "27 Dec 2026, 9:25 AM IST",
+    accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
+    trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
+    topicsCount: 16,
+    breakingCount: 3,
+    highImpactCount: 10,
     executiveSummary:
       "PropIT Intelligence completed the 27 Dec 2026 scan at 9:25 AM IST. @propitIndia still follows 17 accounts, with none newly followed since 26 Dec 2026. It was a quiet weekend window with no breaking approvals or new policy decisions. One new Medium-trend topic was added: GMR Hyderabad International Airport crossing 102 destinations in 2026. Two existing topics were updated in place: Metro Phase-II (state plans to self-fund from April 2027 via loans or HMRL land monetisation if the Centre delays) and the data-centre pipeline (single-source report of a proposed deemed-licence/SEZ/open-market power regime). Routine project ads, promotional posts and non-Hyderabad national news were filtered out.",
     keyMovements: [
