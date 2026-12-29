@@ -14,14 +14,87 @@ const highImpactCount = intelligenceTopics.filter(
 
 export const dailySummaries: DailySummary[] = [
   {
-    date: "28 Dec 2026",
-    dateIso: "2026-12-28",
-    scanTimeIST: "28 Dec 2026, 9:35 AM IST",
+    date: "29 Dec 2026",
+    dateIso: "2026-12-29",
+    scanTimeIST: "29 Dec 2026, 9:40 AM IST",
     accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
     trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
     topicsCount: intelligenceTopics.length,
     breakingCount,
     highImpactCount,
+    executiveSummary:
+      "PropIT Intelligence completed the 29 Dec 2026 scan at 9:40 AM IST, covering 28 Dec ~9:30 AM IST to 29 Dec ~9:30 AM IST. @propitIndia still follows 17 accounts, with none newly followed since 28 Dec 2026. Four new topics were added: the Telangana Assembly passing the Fire Service (Amendment) Bill 2026 (no fire NOC for residential buildings below 21 m); Anarock's 2026 annual data showing Hyderabad sales +12% to 50,155 homes and launches +58% to 68,420 units; RRR North awaiting Union Cabinet nod with NHAI bids due 14 Jan 2027; and draft ECSBC Rules 2026 proposing mandatory green/energy ratings for new buildings of 20,000 sq m+ from 1 Jan 2028. Metro Phase-II was updated in place after Telangana BJP MPs urged PM Modi to prioritise Phase-II and RRR. Routine project ads, promotional posts and non-Hyderabad national news were filtered out.",
+    keyMovements: [
+      "@propitIndia still follows 17 accounts; none were newly followed since 28 Dec 2026. Watchlist unchanged, including @rkproperties8 and @AdarAspire.",
+      "Breaking (new): Telangana Legislative Assembly passed the Fire Service (Amendment) Bill, 2026 on 28 Dec 2026. Residential buildings below 21 m will not need a fire NOC (high-rise threshold moves from 18 m to 21 m). Category A high-risk buildings need a Fire Department NOC; Category B medium-risk buildings need a fire safety certificate based on third-party auditor reports; Category C low-risk buildings use periodic self-certification. Rules and notification are still to follow.",
+      "High (new): Anarock 2026 — Hyderabad sales +12% to 50,155 units (from 44,885) and launches +58% to 68,420 units. Top-7 city sales rose 1% to ~3.99 lakh units; launches hit a record 4,69,640 units (+12%). Average residential prices across the 7 cities rose 7% to ~₹9,890/sq ft. Share of homes above ₹1.5 crore in new supply rose to 46% from 42%. This full-year view differs from PropEquity's Q4-only data (Hyderabad -3% YoY in Oct–Dec); different agencies, periods and methodologies.",
+      "High (new): RRR North (161.51 km) is pending before the PPP Appraisal Committee and then the Union Cabinet. NHAI Hybrid Annuity Model bids are due 14 Jan 2027; the tender may be postponed if clearance is delayed. Telangana says works start within 2–3 months of clearance and finish in about 2.5 years. Alignment approved by MoRTH on 27 Dec 2024 and incorporated in the HMDA Master Plan.",
+      "Medium (new): Draft ECSBC Rules 2026 (G.S.R. 1051(E), dated 7 Dec 2026) propose a minimum BEE 3-star / GRIHA 3-star / IGBC Gold / LEED Gold / GEM-3 rating for new office, commercial, residential or mixed-use buildings of 20,000 sq m+ from 1 Jan 2028. Draft only, open for public comment.",
+      "Update: On 28 Dec 2026, Telangana BJP MPs met PM Modi in Parliament and urged priority for Hyderabad Metro Phase-II and RRR; MPs said the PM responded positively (credibly reported, no official approval).",
+      "Continuing (no new facts, log only): Amgen largest life sciences GCC (@FutureHyderabad recirculation); HYDRAA Lothukunta High Court setback (@regpaper1 recirculation); PropEquity Q4 (@hyderabadprop); Google ₹4,100+ crore Financial District campus construction progress (@HydUrbanRealty, @FutureHyderabad); 4 of India's 10 largest 2026 office leases in Hyderabad — Accenture Kondapur 10.17 lakh sq ft, BA Continuum Madhapur 10.10 lakh, Uber Nanakramguda 9.01 lakh (@HydUrbanRealty recap); Jubilee Hills Check Post–Panjagutta 4.3-km six-lane elevated steel corridor (₹1,090 crore, Dasara 2027 target) progress (@regpaper1); TG RERA delay-compensation orders (@regpaper1) continuing the RERA enforcement theme.",
+      "Outdated/recirculated: Wells Fargo shutting its Chennai GCC and moving staff to Bengaluru/Hyderabad by 2027 (@IndianTechGuide 28 Dec) was first reported May 2025 (Moneycontrol https://www.moneycontrol.com/technology/wells-fargo-to-shut-chennai-gcc-asks-employees-to-move-to-bengaluru-or-hyderabad-article-13016772.html) — not a new topic.",
+      "Filtered (no new topics): routine project ads and payment-plan promotions (Prestige Golden Grove, Levonor Egeira, Prestige Spring Heights, The Cascades, Trilight resale, Subishi City), generic buyer-education posts, non-Hyderabad national news.",
+    ],
+    corridorHighlights: [
+      {
+        corridorId: "west-it",
+        corridorName: "West IT Corridor",
+        highlight:
+          "Anarock's 58% launch surge and the draft ECSBC green-rating rule affect large West IT launches in Kokapet, Neopolis and the Financial District. Google Financial District campus progress and the 2026 office-lease recap were continuing coverage.",
+      },
+      {
+        corridorId: "south-airport",
+        corridorName: "South / Airport",
+        highlight: "No new 29 Dec clustered development.",
+      },
+      {
+        corridorId: "core-ghmc",
+        corridorName: "Core GHMC",
+        highlight:
+          "Statewide fire-NOC relief for residential buildings below 21 m applies across GHMC/HMDA. Jubilee Hills Check Post–Panjagutta 4.3-km six-lane elevated steel corridor progress continued. Metro Phase-II remains without Central approval after the BJP MPs' meeting with the PM.",
+      },
+      {
+        corridorId: "north-west",
+        corridorName: "North-West",
+        highlight:
+          "RRR North (Sangareddy–Narsapur–Tupran arc) awaits CCEA; NHAI bids due 14 Jan 2027. Not yet sanctioned.",
+      },
+      {
+        corridorId: "north-east",
+        corridorName: "North-East",
+        highlight:
+          "RRR North alignment continues through Gajwel–Jagadevpur–Bhongir–Choutuppal; Cabinet approval and bid award remain the milestones to watch.",
+      },
+      {
+        corridorId: "outer-south-west",
+        corridorName: "Outer South-West",
+        highlight: "No new 29 Dec clustered development.",
+      },
+    ],
+    actionTakeaways: [
+      "Track fire rules notification after the Assembly passed the Fire Service (Amendment) Bill 2026; sub-21 m residential projects would skip the fire NOC once rules follow.",
+      "Watch unsold inventory given Anarock's 58% Hyderabad launch surge vs 12% sales growth; treat the full-year Anarock view and PropEquity's Q4 dip as different agencies, periods and methodologies.",
+      "Watch CCEA/PPPAC on RRR North and Metro Phase-II; NHAI bids for RRR North are due 14 Jan 2027, and the PM meeting is not an official approval.",
+      "Comment window on the ECSBC draft: if notified, large 20,000 sq m+ projects planned for 2028+ would need a green/energy rating.",
+    ],
+    verificationNotes: [
+      "Intelligence topics last verified at 29 Dec 2026, 9:40 AM IST. @propitIndia following list unchanged at 17 accounts; none newly followed since 28 Dec 2026.",
+      "Fire Service (Amendment) Bill 2026 is officially confirmed as passed by the Telangana Legislative Assembly. Rules and notification are still to follow.",
+      "Anarock figures come from 3 outlets citing the same Anarock Research dataset (one primary source), plus 2 watchlist X accounts.",
+      "RRR North status is officially confirmed via the R&B Minister's statement in the Legislative Council. The PM's 'positive response' on RRR and Metro Phase-II is credibly reported via MPs only, not an official approval.",
+      "ECSBC Rules 2026 remain a draft notification (G.S.R. 1051(E), dated 7 Dec 2026), not final.",
+      "Wells Fargo Chennai GCC closure recirculated on 28 Dec was first reported May 2025 and was not added as a new topic. Continuing items (Amgen GCC, HYDRAA Lothukunta, PropEquity Q4, Google Financial District campus, 2026 office leases, Jubilee Hills–Panjagutta steel corridor, TG RERA delay-compensation orders) had no new facts.",
+    ],
+  },
+  {
+    date: "28 Dec 2026",
+    dateIso: "2026-12-28",
+    scanTimeIST: "28 Dec 2026, 9:35 AM IST",
+    accountsFollowedCount: FOLLOWED_BY_PROPIT_COUNT,
+    trackedAccountsCount: TRACKED_X_ACCOUNTS_COUNT,
+    topicsCount: 17,
+    breakingCount: 3,
+    highImpactCount: 10,
     executiveSummary:
       "PropIT Intelligence completed the 28 Dec 2026 scan at 9:35 AM IST. @propitIndia still follows 17 accounts, with none newly followed since 27 Dec 2026. There were no breaking approvals or new policy decisions in the window. One new Medium-trend topic was added: PropEquity's Q4 2026 data showing Hyderabad housing sales down 3% YoY to 13,498 units, against an 8% national fall. One topic was updated in place: Amgen's Hyderabad footprint reaching about 8.14 lakh sq ft, reported as the city's largest life sciences GCC. Routine project ads, promotional posts and non-Hyderabad national news were filtered out.",
     keyMovements: [

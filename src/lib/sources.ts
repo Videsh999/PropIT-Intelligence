@@ -37,6 +37,9 @@ const NEWS_LABELS: Record<string, string> = {
   "andhrajyothy.com": "Andhra Jyothy",
   "dailypioneer.com": "The Daily Pioneer",
   "wrenews.com": "WREN News",
+  "businessworld.in": "BW Businessworld",
+  "telugu360.com": "Telugu360",
+  "bizzbuzz.news": "Bizz Buzz",
 };
 
 const OFFICIAL_HOST_MARKERS = [

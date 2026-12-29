@@ -5,6 +5,44 @@ export { LAST_VERIFIED_SCAN_FULL };
 
 export const intelligenceTopics: IntelligenceTopic[] = [
   {
+    id: "tg-fire-service-amendment-bill-2026",
+    headline:
+      "Telangana Assembly Passes Fire Service (Amendment) Bill 2026: Risk-Based Fire Safety Regime, No Fire NOC for Residential Buildings Below 21 m",
+    category: "Government",
+    location:
+      "Statewide; most relevant to Hyderabad (GHMC/HMDA) residential and high-rise construction",
+    whatHappened:
+      "On Monday 28 Dec 2026 the Telangana Legislative Assembly passed the Telangana Fire Service (Amendment) Bill, 2026, comprehensively amending the Fire Service Act, 1999. Buildings are classified into three categories by occupancy, height and floor area: Category A (high-risk) need a Fire Department NOC; Category B (medium-risk) need a fire safety certificate based on qualified third-party auditor reports; Category C (low-risk) use periodic self-certification. Residential buildings below 21 m will not need a fire NOC (the high-rise threshold moves from 18 m to 21 m). Fire safety managers become mandatory in high-risk buildings; fire/life-safety and electrical audits are required for Category A renewals; auditors can be suspended for false reporting. Transport Minister Ponnam Prabhakar introduced it on behalf of CM Revanth Reddy. Opposition (BRS's T. Harish Rao) questioned cutting the jail term from 3 years to 3 months and the fine from ₹5 lakh to ₹1 lakh; BJP MLA Palvai Harish Babu questioned raising the threshold to 21 m and moving G+6 buildings to non-high-rise.",
+    whyItMatters:
+      "Removes a fire-NOC step for mid-rise (roughly G+6) residential projects, which could shorten approval timelines and lower compliance cost for the large mid-segment supply around Hyderabad; shifts medium-risk buildings to third-party audits. Safety concerns and lighter penalties are a reputational/regulatory watch point; rules and notification are still to follow.",
+    sourceLinks: [
+      "https://www.thehindu.com/news/national/telangana/telangana-assembly-passes-fire-service-amendment-bill-amid-opposition-concerns/article71865029.ece",
+      "https://newsmeter.in/regional/telangana/new-fire-safety-law-in-telangana-who-needs-a-fire-noc-and-who-is-exempt-782225",
+      "https://hyderabadmail.com/telangana-fire-services-amendment-bill-risk-based-safety-norms/",
+      "https://www.thehansindia.com/news/cities/hyderabad/telangana-assembly-passes-fire-safety-amendment-bill-1157004",
+      "https://x.com/regpaper1/status/2137509482238234930",
+    ],
+    publishedDetected:
+      "Passed 28 Dec 2026 (Assembly); NewsMeter published 28 Dec 2026, 7:39 PM IST; @regpaper1 posted 28 Dec 2026, 4:52 PM IST; detected 29 Dec 2026, 9:40 AM IST",
+    sourceCount: 5,
+    verification: "Officially confirmed",
+    trendLevel: "Breaking",
+    realEstateImpact:
+      "High — Directly changes approval requirements for residential construction across Hyderabad.",
+    impactLevel: "High",
+    impactExplanation:
+      "Directly changes approval requirements for residential construction across Hyderabad.",
+    corridorIds: [
+      "south-airport",
+      "west-it",
+      "core-ghmc",
+      "north-west",
+      "north-east",
+      "outer-south-west",
+    ],
+    relatedHandles: ["@regpaper1"],
+  },
+  {
     id: "nh65-hyderabad-vijayawada",
     headline:
       "Union Cabinet Approves ₹10,287.08-Crore Six-Laning of 226.30-km Hyderabad–Vijayawada NH-65 Corridor",
@@ -81,7 +119,7 @@ export const intelligenceTopics: IntelligenceTopic[] = [
     location:
       "Hyderabad Metropolitan Region (7 proposed Phase-II corridors spanning 122.9 km)",
     whatHappened:
-      "Telangana CM A. Revanth Reddy met Union Housing & Urban Affairs Minister Manohar Lal Khattar in New Delhi seeking immediate clearance for the 122.9-km, ₹38,595-crore Hyderabad Metro Phase-II proposed as a 50:50 Centre–State JV. He noted more than two years of delay since DPR submission has escalated costs by about ₹2,000 crore per year, and said Telangana will wait three months for Central approval before starting Phase-II works on its own if required. This updates the earlier Phase-I takeover / Phase-II delay story; it is not a Central approval. Update (26 Dec 2026): Deccan Chronicle, citing official sources, reports the state will wait until March 2027 for Central approval and plans to begin Phase-II work in April 2027 even without Central funding. Low-interest loans are the preferred route (Phase I was funded by PFC at ~7%); otherwise the state may monetise part of the nearly 200 acres held by HMRL in Miyapur, Uppal and Falaknuma. Implementation model and funding pattern are not yet finalised. Corridors: Nagole–Shamshabad Airport (36.8 km), Raidurg–Kokapet Neopolis (11.6 km), MGBS–Chandrayangutta (7.5 km), Miyapur–Patancheru (13.4 km), LB Nagar–Hayathnagar (7.1 km), JBS–Medchal (24.5 km), JBS–Shamirpet (22 km). The self-funding/land-monetisation plan is credibly reported, not officially announced.",
+      "Telangana CM A. Revanth Reddy met Union Housing & Urban Affairs Minister Manohar Lal Khattar in New Delhi seeking immediate clearance for the 122.9-km, ₹38,595-crore Hyderabad Metro Phase-II proposed as a 50:50 Centre–State JV. He noted more than two years of delay since DPR submission has escalated costs by about ₹2,000 crore per year, and said Telangana will wait three months for Central approval before starting Phase-II works on its own if required. This updates the earlier Phase-I takeover / Phase-II delay story; it is not a Central approval. Update (26 Dec 2026): Deccan Chronicle, citing official sources, reports the state will wait until March 2027 for Central approval and plans to begin Phase-II work in April 2027 even without Central funding. Low-interest loans are the preferred route (Phase I was funded by PFC at ~7%); otherwise the state may monetise part of the nearly 200 acres held by HMRL in Miyapur, Uppal and Falaknuma. Implementation model and funding pattern are not yet finalised. Corridors: Nagole–Shamshabad Airport (36.8 km), Raidurg–Kokapet Neopolis (11.6 km), MGBS–Chandrayangutta (7.5 km), Miyapur–Patancheru (13.4 km), LB Nagar–Hayathnagar (7.1 km), JBS–Medchal (24.5 km), JBS–Shamirpet (22 km). The self-funding/land-monetisation plan is credibly reported, not officially announced. Update (28 Dec 2026): Telangana BJP MPs met PM Modi in Parliament and urged priority for Hyderabad Metro Phase-II and RRR; MPs said the PM responded positively (credibly reported, no official approval).",
     whyItMatters:
       "Metro Phase-II is a primary transit driver for peripheral appreciation. The 3-month timeline signals urgency, but analysts flagged skepticism about full-scale execution without Central equity or approvals. Possible HMRL land monetisation at Miyapur, Uppal and Falaknuma could bring large land parcels to market near existing metro stations.",
     sourceLinks: [
@@ -98,10 +136,12 @@ export const intelligenceTopics: IntelligenceTopic[] = [
       "https://x.com/hyderabadprop/status/2136305168019067124",
       "https://x.com/SaiKris74425063/status/2136303482743464283",
       "https://www.deccanchronicle.com/southern-states/telangana/telangana-eyes-own-funding-for-metro-phase-ii-2017674",
+      "https://www.deccanchronicle.com/southern-states/telangana/modi-tells-bjp-mps-to-stay-among-people-and-promises-that-the-centre-will-continue-to-back-states-growth-2018236",
+      "https://x.com/SaiKris74425063/status/2137742608936182114",
     ],
     publishedDetected:
-      "24–25 Dec 2026; Detected 25 Dec 2026, 9:15 AM IST; Updated 26 Dec 2026, 10:11 PM IST (Deccan Chronicle); Detected 27 Dec 2026, 9:25 AM IST",
-    sourceCount: 9,
+      "24–25 Dec 2026; Detected 25 Dec 2026, 9:15 AM IST; Updated 26 Dec 2026, 10:11 PM IST (Deccan Chronicle); Detected 27 Dec 2026, 9:25 AM IST; Update 28 Dec 2026 (BJP MPs meet PM Modi; Deccan Chronicle and @SaiKris74425063 29 Dec 2026, 8:18 AM IST); Detected 29 Dec 2026, 9:40 AM IST",
+    sourceCount: 11,
     verification: "Officially confirmed",
     trendLevel: "Breaking",
     realEstateImpact:
@@ -336,6 +376,100 @@ export const intelligenceTopics: IntelligenceTopic[] = [
       "Judicial scrutiny clarifies legal boundaries on HYDRAA land enforcement, while new NABL testing labs raise quality compliance standards for urban projects.",
     corridorIds: ["core-ghmc"],
     relatedHandles: ["@regpaper1", "@abhinavaduri9"],
+  },
+  {
+    id: "anarock-2026-annual-hyderabad-sales",
+    headline:
+      "Anarock 2026: Hyderabad Leads Top-7 Cities With 12% Sales Growth to 50,155 Homes as Launches Surge 58% to a Record 68,420 Units",
+    category: "Market Trend",
+    location: "Hyderabad (citywide)",
+    whatHappened:
+      "Anarock Research data published 28 Dec 2026: housing sales across India's top 7 cities rose just 1% in 2026 to ~3.99 lakh units while launches hit an all-time high of 4,69,640 units (+12%). Hyderabad recorded the highest sales growth: +12% to 50,155 units (from 44,885) and the sharpest supply jump: launches +58% to 68,420 units. Average residential prices across the 7 cities rose 7% to ~₹9,890/sq ft. Share of homes above ₹1.5 crore in new supply rose to 46% from 42%.",
+    whyItMatters:
+      "Confirms Hyderabad as the strongest-growing major housing market of 2026, but supply grew far faster than sales, pointing to rising unsold inventory, sharper project selection and buyer negotiating power, especially in premium West-corridor launches. Note: this full-year view differs from PropEquity's Q4-only data (Hyderabad -3% YoY in Oct–Dec); different agencies, periods and methodologies, not a contradiction to resolve silently.",
+    sourceLinks: [
+      "https://www.businessworld.in/article/housing-sales-rise-1-in-2026-new-launches-hit-record-high-anarock-640248",
+      "https://m.economictimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
+      "https://wrenews.com/anarock-housing-sales-in-indias-top-seven-cities-rise-1-to-399035-units-in-2026-as-new-launches-hit-record-469640/",
+      "https://x.com/regpaper1/status/2137473522037567789",
+      "https://x.com/HydUrbanRealty/status/2137531196850757877",
+    ],
+    publishedDetected:
+      "Published 28 Dec 2026 (BW Businessworld, ET); @regpaper1 posted 28 Dec 2026, 2:29 PM IST; @HydUrbanRealty posted 28 Dec 2026, 6:18 PM IST; detected 29 Dec 2026, 9:40 AM IST",
+    sourceCount: 5,
+    verification: "Credibly reported",
+    trendLevel: "High",
+    realEstateImpact:
+      "High — Sets the 2026 benchmark for Hyderabad demand vs supply; oversupply risk is the key takeaway for investors.",
+    impactLevel: "High",
+    impactExplanation:
+      "Sets the 2026 benchmark for Hyderabad demand vs supply; oversupply risk is the key takeaway for investors.",
+    corridorIds: ["core-ghmc", "west-it"],
+    relatedHandles: ["@regpaper1", "@HydUrbanRealty"],
+  },
+  {
+    id: "rrr-north-ccea-approval",
+    headline:
+      "RRR North (161.51 km) Awaits Union Cabinet Nod; Telangana Says Works Start Within 2–3 Months of Clearance, NHAI Bids Due 14 Jan 2027",
+    category: "Infrastructure",
+    location:
+      "Regional Ring Road North: Sangareddy – Narsapur – Tupran – Gajwel – Jagadevpur – Bhongir – Choutuppal (Hyderabad outer region)",
+    whatHappened:
+      "R&B Minister Komatireddy Venkat Reddy told the Telangana Legislative Council (28 Dec 2026) that the 161.51-km six-lane northern section of the RRR is pending before the PPP Appraisal Committee and then the Union Cabinet (CCEA). NHAI has invited Hybrid Annuity Model bids with 14 Jan 2027 as the last date, though the tender may be postponed if clearance is delayed. Construction is expected to start within 2–3 months of approval and finish in about 2.5 years. The alignment (approved by MoRTH on 27 Dec 2024) is incorporated in the HMDA Master Plan; Hyderabad Growth Corridor Ltd coordinates land acquisition. Separately, Telangana BJP MPs (with Union Ministers G. Kishan Reddy and Bandi Sanjay) met PM Modi in Parliament and urged priority for RRR and Hyderabad Metro Phase-II; MPs said the PM responded positively (as reported, not an official approval).",
+    whyItMatters:
+      "RRR North is the key trigger for land and plotted-development values along the Sangareddy–Gajwel–Bhongir–Choutuppal arc and for logistics/industrial parks north of ORR. Cabinet approval and bid award are the milestones to watch; until then timelines remain uncertain.",
+    sourceLinks: [
+      "https://hyderabadmail.com/rrr-north-construction-ccea-approval-komatireddy/",
+      "https://www.telugu360.com/regional-ring-road-northern-stretch-awaits-centres-nod-works-to-begin-within-three-months-of-approval/",
+      "https://www.bizzbuzz.news/State/Telangana/northern-rrr-work-to-begin-in-three-months-1422666",
+      "https://www.deccanchronicle.com/southern-states/telangana/modi-tells-bjp-mps-to-stay-among-people-and-promises-that-the-centre-will-continue-to-back-states-growth-2018236",
+      "https://x.com/TOIHyderabad/status/2137493027799310394",
+      "https://x.com/HydUrbanRealty/status/2137561861650616639",
+      "https://x.com/SaiKris74425063/status/2137742608936182114",
+    ],
+    publishedDetected:
+      "Hyderabad Mail published 28 Dec 2026, 2:33 PM IST; @TOIHyderabad posted 28 Dec 2026, 3:47 pm IST; @SaiKris74425063 posted 29 Dec 2026, 8:18 AM IST; detected 29 Dec 2026, 9:40 AM IST",
+    sourceCount: 7,
+    verification: "Officially confirmed",
+    trendLevel: "High",
+    realEstateImpact:
+      "High — A pending central approval that would unlock the northern growth arc; not yet sanctioned.",
+    impactLevel: "High",
+    impactExplanation:
+      "A pending central approval that would unlock the northern growth arc; not yet sanctioned.",
+    corridorIds: ["core-ghmc", "north-west", "north-east"],
+    relatedHandles: ["@HydUrbanRealty", "@SaiKris74425063"],
+  },
+  {
+    id: "ecsbc-green-rating-2028",
+    headline:
+      "Draft ECSBC Rules 2026: Green/Energy Rating to Be Mandatory for New Buildings of 20,000 sq m+ From 1 Jan 2028",
+    category: "Government",
+    location:
+      "National draft rule; applies to large Hyderabad residential, commercial and office projects (Financial District, Kokapet, Neopolis, HITEC City etc.)",
+    whatHappened:
+      "The Union Ministry of Power published draft Energy Conservation and Sustainable Building Code Rules, 2026 (G.S.R. 1051(E), dated 7 Dec 2026) proposing that new office, commercial, residential or mixed-use buildings/complexes of 20,000 sq m+ built-up area get a minimum BEE 3-star / GRIHA 3-star / IGBC Gold / LEED Gold / GEM-3 rating from 1 Jan 2028; provisional rating with the building plan and final rating with the occupancy certificate. It is a draft open for public comment, not final. Recirculated by watchlist accounts on 28 Dec.",
+    whyItMatters:
+      "Most large Hyderabad gated communities and office campuses exceed 20,000 sq m, so if notified it adds design and certification cost and timelines for projects planned for 2028+, and favours Grade-A developers already building green.",
+    sourceLinks: [
+      "https://www.moneycontrol.com/news/business/new-green-building-rules-from-2028-large-projects-to-face-mandatory-ratings-14112569.html",
+      "https://timesofindia.indiatimes.com/india/govt-revises-green-building-norms-proposes-mandatory-ratings-from-jan-2028/articleshow/136799010.cms",
+      "https://www.cnbctv18.com/real-estate/green-certification-may-become-mandatory-for-large-buildings-from-2028-rules-validity-explained-20056548.htm",
+      "https://x.com/IndianTechGuide/status/2137539860504145946",
+      "https://x.com/regpaper1/status/2137451605490606469",
+    ],
+    publishedDetected:
+      "Draft dated 7 Dec 2026; @regpaper1 posted 28 Dec 2026, 1:02 PM IST; @IndianTechGuide posted 28 Dec 2026, 6:53 PM IST; detected 29 Dec 2026, 9:40 AM IST",
+    sourceCount: 5,
+    verification: "Credibly reported",
+    trendLevel: "Medium",
+    realEstateImpact:
+      "Medium — Future compliance cost for large projects; draft only.",
+    impactLevel: "Medium",
+    impactExplanation:
+      "Future compliance cost for large projects; draft only.",
+    corridorIds: ["core-ghmc", "west-it"],
+    relatedHandles: ["@IndianTechGuide", "@regpaper1"],
   },
   {
     id: "propequity-q4-2026-housing-sales",
