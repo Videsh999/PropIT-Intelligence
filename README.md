@@ -49,5 +49,5 @@ Import this repository into Vercel. The default Next.js build settings are suffi
 - `GET /api/training-data` — versioned JSON (`schemaVersion: "1.0.0"`)
 - `GET /api/training-data?format=jsonl` — newline-delimited training records
 
-Last verified intelligence scan: 28 Dec 2026, 9:35 AM IST (UTC+5:30).
+Last verified intelligence scan: 29 Dec 2026, 9:40 AM IST (UTC+5:30).
 `@propitIndia` following list synced: 24 Dec 2026, 4:25 PM IST (UTC+5:30).
